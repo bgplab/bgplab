@@ -12,7 +12,8 @@ in the <category>/<lab> directory of the repository.
 
 - [Labs Overview](https://bgplabs.net/index.md): This series of BGP hands-on labs will help you master numerous aspects of EBGP, IBGP, and BGP routing policy configuration on a platform of your choice, including:
 - [Labs by BGP Attributes and Technologies](https://bgplabs.net/2-labs-by-technology.md): This page contains the alphabetical list of BGP attributes and technologies and the labs you can use to practice them:
-- [Upcoming Labs](https://bgplabs.net/3-upcoming.md): While we're working on new stuff, you can already enjoy two dozen labs. In case you're curious about what's coming next, here's what we're working on:
+- [Upcoming Labs](https://bgplabs.net/3-upcoming.md): You can already enjoy dozens of lab exercises, but there are still things worth developing, for example:
+- [Contributing](https://bgplabs.net/6-contribute.md): Found a great blog post explaining the BGP feature you practiced in a lab exercise? Figured out where your favorite vendor hid the BGP configuration guide? Have an idea for a lab scenario (or, even better, a working lab topology)? Please share it wit...
 - [About the Project](https://bgplabs.net/99-about.md): In the early 1990s, I managed to persuade the powers that be within Cisco's European training organization that they needed a deep-dive BGP course, resulting in a three-day (later extended to five days) Advanced BGP Configuration and Troubleshooting...
 
 ## Installation

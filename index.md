@@ -21,6 +21,8 @@ Dozens of labs are already waiting for you (with more [coming soon](3-upcoming.m
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/bgplab/bgplab)
 
+Finally, if the labs helped you master BGP, please [pay it forward](https://en.wikipedia.org/wiki/Pay_it_forward) -- [make the lab exercises better](6-contribute.md#config), or [contribute your own scenarios](6-contribute.md#lab).
+
 ## Deploy BGP in Your Network
 
 In the first set of the BGP labs, you'll master these skills:
