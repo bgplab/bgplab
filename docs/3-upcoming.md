@@ -1,6 +1,6 @@
 # Upcoming Labs
 
-While we're working on new stuff, you can already enjoy [two dozen](index.md) labs. In case you're curious about what's coming next, here's what we're working on:
+You can already enjoy [dozens of lab exercises](index.md), but there are still things worth developing, for example:
 
 * [Implement Anycast Services with BGP](challenge/02-anycast.md) 
 * [EBGP-Only Data Center Design](challenge/05-ebgp-dc.md)
@@ -8,11 +8,6 @@ While we're working on new stuff, you can already enjoy [two dozen](index.md) la
 * [Firewall-on-a-stick scenario with two VRFs in the directly attached router](challenge/21-loopback-vrf.md).
 
 We have plenty of other ideas, including:
-
-## Basic BGP Setup
-
-Advanced exercises:
-: * Configure BGP graceful restart
 
 ## Controlling Inbound Traffic
 

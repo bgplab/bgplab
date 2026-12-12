@@ -10,7 +10,7 @@ The project uses _[netlab](https://netlab.tools)_[^HT] to set up the labs and FR
 
 You'll find the lab topology files and initial device configurations in a [GitHub repository](https://github.com/ipspace/bgplab), but you might [explore the lab exercises first](https://bgplabs.net/).
 
-I also created a long list of [labs that would be nice to have](https://bgplabs.net/3-upcoming/). I probably missed something important -- please [open an issue](https://github.com/bgplab/bgplab/issues) or a [discussion](https://github.com/bgplab/bgplab/discussions), or (even better) become a contributor and submit a PR.
+I also created a long list of [labs that would be nice to have](https://bgplabs.net/3-upcoming/). I probably missed something important -- please [open an issue](https://github.com/bgplab/bgplab/issues) or a [discussion](https://github.com/bgplab/bgplab/discussions), or (even better) [become a contributor](6-contribute.md) and submit a PR.
 
 [^EC]: The echoes of those ideas are still visible (if you know where to look) in the Configuring BGP on Cisco Routers course --  ABCT eventually morphed into CBCR and became part of the original CCIP curriculum in the early 2000s, but that's another story.
 
