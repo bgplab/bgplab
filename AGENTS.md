@@ -18,11 +18,11 @@ There is no application code to build; the "code" is YAML topologies, Jinja2 tem
 | Path | Contents |
 |------|----------|
 | `basic/`, `ibgp/`, `session/`, `policy/`, `lb/`, `challenge/` | Lab directories, grouped by category. One directory per lab (e.g., `basic/1-session/`). |
-| `docs/` | MkDocs source. `docs/<category>/<lab>.md` is the lab description; `docs/<category>/*.png` are topology diagrams and validation screenshots; `docs/<category>/index.md` are category overviews. |
+| `docs/` | MkDocs source. `docs/<category>/<lab>.md` is the lab description; `docs/<category>/*.png` are topology diagrams and validation screenshots; `docs/basic/index.md` (covers the `basic`, `ibgp`, `session`, and `lb` labs) and `docs/policy/index.md` are section overviews. |
 | `docs/index.md`, `docs/2-labs-by-technology.md`, `docs/3-upcoming.md` | Site home page, labs indexed by BGP feature, and planned labs. |
 | `docs/1-setup.md`, `docs/4-codespaces.md`, `docs/5-tools.md`, `docs/external/` | Installation, Codespaces, external tools, custom lab infrastructure. |
 | `defaults.yml` | Project-wide netlab defaults pulled in by every topology (`defaults.sources.extra`): default device (`frr`), provider (`clab`), external-router device, plugin search path, `network_xray` tool definition. |
-| `plugin/` | Project netlab plugins: `check_validate` (netlab version checks, drops tests for unsupported external devices), `adjust` (removes/replaces topology settings when a device lacks a feature; driven by `_adjust`), `check_extra_config`, `enable_fix_config`, `external_devices`. |
+| `plugin/` | Project netlab plugins: `check_validate` (removes validation tests when the netlab release is too old; only warns when the external-router device is not in the tests' `devices` list), `adjust` (removes/replaces topology settings when a device lacks a feature; driven by `_adjust`), `check_extra_config`, `enable_fix_config`, `external_devices`. |
 | `topology/` | Shared reference topologies (e.g., `4-router.yml`). |
 | `_template/` | Starting point for a new lab: `topology.yml`, `validate.yml`, `README.md`, and `index.md` (docs page skeleton). |
 | `_tools/` | Maintenance scripts. `check_topology.py` is used by pre-commit; `fix_docs.py`/`fix_readme.py` are one-off migration helpers. |
@@ -96,7 +96,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a single charac
    - Use **netlab features** (`bgp.*` attributes, `frr.daemons`, `bgp.session`/`bgp.policy` plugins) instead of custom configuration templates whenever possible. When a feature isn't supported on every external-router device, use `_adjust` to remove it and warn the user.
    - Custom device config goes into `<name>/<device>.j2` or `<name>/<node>.<device>.j2` inside the lab directory and is referenced with `config: [ <name> ]` on the node.
    - `message:` — tells the user the lab is ready and which node to connect to.
-   - Do not use the `name:` attribute or symlinks (they were removed project-wide).
+   - Do not use the top-level topology `name:` attribute or symlinks (they were removed project-wide). Link-level `name:` attributes (link descriptions) are fine.
 3. **`validate.yml`** — tests run from the external routers using netlab validation plugins (`bgp_neighbor`, `bgp_prefix`, …). Restrict tests to devices that support them (`devices: [ frr, eos ]`). Reference prefixes as `nodes.<node>.bgp.advertise[0].ipv4`, not `bgp.originate`.
 4. **`README.md`** — one line: `# <Title>` plus a link to `../../docs/<category>/<lab>.md` (see `_template/README.md`).
 5. **Docs page `docs/<category>/<lab>.md`** — start from `_template/index.md`, then mirror the structure of a finished lab (reference: `docs/basic/1-session.md`):
@@ -111,8 +111,8 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a single charac
 6. **Images** — put `topology-<slug>.png` and `<category>-<slug>-validate.png` next to the docs page.
 7. **Register the lab** — a lab doesn't appear on the site until it is linked:
    - `mkdocs.yml` `nav:` (in the right section),
-   - the category overview `docs/<category>/index.md`,
-   - `docs/index.md` (if it's a challenge lab or the list needs it) and `docs/2-labs-by-technology.md` under each relevant technology,
+   - the section overview: `docs/basic/index.md` for `basic`, `ibgp`, `session`, and `lb` labs, `docs/policy/index.md` for `policy` labs, or the "Challenge Labs" list in `docs/index.md` for `challenge` labs (there are no other `index.md` overview pages),
+   - `docs/index.md` if the new lab belongs in one of its summary lists, and `docs/2-labs-by-technology.md` under each relevant technology,
    - the top-level `README.md` lab list (links use the lab directory, e.g. `policy/1-weights`),
    - remove it from `docs/3-upcoming.md` if it was listed there.
    Unfinished labs go into the "Upcoming" nav section with the "still under development" tip from the template.
