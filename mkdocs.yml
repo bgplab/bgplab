@@ -4,6 +4,7 @@ site_name: BGP Labs
 docs_dir: docs
 site_dir: _html
 repo_url: https://github.com/bgplab/bgplab
+edit_uri: blob/master/docs/
 site_url: https://bgplabs.net/
 site_description: Hands-on BGP labs using virtual devices
 site_author: Ivan Pepelnjak, ipSpace.net AG
@@ -15,6 +16,7 @@ extra:
     'GitHub Codespaces': '4-codespaces'
     'Additional Tools': '5-tools'
     'Upcoming Labs': '3-upcoming'
+    'Contribute': '6-contribute'
     'About': '99-about'
   min_extra_toc: 3
   llmstxt:
@@ -43,6 +45,7 @@ nav:
   - index.md
   - 2-labs-by-technology.md
   - "Upcoming Labs": 3-upcoming.md
+  - 6-contribute.md
   - 99-about.md
 - Installation:
   - 1-setup.md
