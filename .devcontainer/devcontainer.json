@@ -1,5 +1,5 @@
 {
-    "image": "ghcr.io/ipspace/netlab/devcontainer:26.10",
+    "image": "ghcr.io/ipspace/netlab/devcontainer:26.12",
     "hostRequirements": {
         "cpus": 2,
         "memory": "8gb",
