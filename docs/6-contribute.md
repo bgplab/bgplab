@@ -63,7 +63,7 @@ The lab exercises should:
 
 Every lab exercise consists of:
 
-* A lab directory (for example, `basic/1-session`) containing the _netlab_ topology file (`topology.yml`), the validation tests (`validate.yml`), and a one-line `README.md`
+* A lab directory (for example, `basic/1-session`) containing the _netlab_ topology file (`topology.yml`), the validation tests (`validate.yml`), and a short `README.md` (a link to the lab description and the topology diagram)
 * The lab description (for example, `docs/basic/1-session.md`) with the lab topology diagram and validation printouts in the same directory
 * Links to the new lab from `mkdocs.yml`, the overview pages, and the top-level `README.md`.
 

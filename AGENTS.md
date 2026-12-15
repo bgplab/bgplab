@@ -98,7 +98,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a single charac
    - `message:` — tells the user the lab is ready and which node to connect to.
    - Do not use the top-level topology `name:` attribute or symlinks (they were removed project-wide). Link-level `name:` attributes (link descriptions) are fine.
 3. **`validate.yml`** — tests run from the external routers using netlab validation plugins (`bgp_neighbor`, `bgp_prefix`, …). Restrict tests to devices that support them (`devices: [ frr, eos ]`). Reference prefixes as `nodes.<node>.bgp.advertise[0].ipv4`, not `bgp.originate`.
-4. **`README.md`** — one line: `# <Title>` plus a link to `../../docs/<category>/<lab>.md` (see `_template/README.md`).
+4. **`README.md`** — `# <Title>`, a one-line link to `../../docs/<category>/<lab>.md`, and the topology diagram (`![Lab topology](../../docs/<category>/topology-<slug>.png)`); see `_template/README.md`.
 5. **Docs page `docs/<category>/<lab>.md`** — start from `_template/index.md`, then mirror the structure of a finished lab (reference: `docs/basic/1-session.md`):
    - `# Title`, introduction, `![Lab topology](topology-<slug>.png)`
    - `## Device Requirements {#req}`
