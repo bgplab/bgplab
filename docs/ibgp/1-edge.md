@@ -1,3 +1,6 @@
+---
+description: "Add a second WAN edge router to your site, connect the edge routers with IBGP, and make sure traffic toward each ISP uses the direct uplink."
+---
 # Establish an IBGP Session Between WAN Edge Routers
 
 The *[Setting Up BGP](../basic/index.md#simple)* lab exercises covered the simplest possible scenario: your site has a single WAN edge router running BGP with one or more upstream Internet Service Providers (ISPs). That scenario is implausible -- an organization investing in its own IP address space and AS number usually does that to achieve higher resilience of its Internet connectivity, and having a single WAN edge router is not good enough for that.

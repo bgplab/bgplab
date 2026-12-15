@@ -1,3 +1,6 @@
+---
+description: "Implement the ISP side of a community-based routing policy: set BGP local preference based on the communities attached to customer routes."
+---
 # Use BGP Communities in Routing Policies
 
 In the previous lab exercise, you set a [BGP community on outbound updates](8-community-attach.md) to tell the upstream ISP to reduce its local preference. In this lab, you'll implement the ISP part of that solution: changing the BGP local preference based on the BGP communities attached to incoming BGP routes.

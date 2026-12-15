@@ -1,3 +1,6 @@
+---
+description: "Lab exercises covering the BGP basics: EBGP sessions, IPv4 and IPv6 prefixes, session protection, IBGP, AS-path manipulation, and load balancing."
+---
 # Deploy BGP in Your Network
 
 The first set of the BGP labs focuses on the basics:

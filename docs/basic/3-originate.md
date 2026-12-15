@@ -1,3 +1,6 @@
+---
+description: "Advertise your IPv4 address space to two upstream ISPs over EBGP sessions so the rest of the Internet can reach your site."
+---
 # Advertise IPv4 Prefixes to BGP Neighbors
 
 In the [previous lab exercise](2-multihomed.md), you configured EBGP sessions with two routers belonging to upstream ISPs. Now it's time to advertise your address space (IPv4 prefixes) to them so you'll start receiving some traffic.

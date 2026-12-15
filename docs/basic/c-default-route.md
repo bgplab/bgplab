@@ -1,3 +1,6 @@
+---
+description: "Advertise the default route to a BGP neighbor and use an outbound filter to stop sending it the rest of your BGP table."
+---
 # Advertise Default Route in BGP
 
 In environments without a reliable link-layer failure detection mechanism, you might rely on a routing protocol (and BFD) to detect link failures. BGP is often used as a routing protocol between Service Providers and their customers (or between data center fabric switches and servers) because it has sufficient security mechanisms to make it safe to use with untrusted devices.

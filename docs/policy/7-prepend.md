@@ -1,3 +1,6 @@
+---
+description: "Use AS-path prepending to influence the incoming traffic flow of a site connected to two different upstream ISPs."
+---
 # Use AS-Path Prepending to Influence Incoming Traffic Flow
 
 In the previous lab exercises, you [used BGP Multi-Exit Discriminator](6-med.md) to tell routers in an adjacent autonomous system which link(s) you prefer. That approach no longer works if your BGP router has connections to multiple upstream autonomous systems.

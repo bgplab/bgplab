@@ -1,3 +1,6 @@
+---
+description: "Use a WAN VRF on a single router to run a multihop EBGP session across a firewall between your internal network and the Internet uplink."
+---
 # Run EBGP Between VRF Instances on a Single Router
 
 In the [Running EBGP Across a Firewall](../basic/e-ebgp-multihop.md) lab exercise, you learned how to establish a multihop EBGP session across a layer-3 firewall between an internal router and a WAN edge router.

@@ -1,3 +1,6 @@
+---
+description: "Use BGP Additional Paths to make route reflectors send multiple paths to their clients, enabling IBGP load balancing behind a route reflector."
+---
 # IBGP Load Balancing with BGP Additional Paths
 
 In the [previous lab exercise](3-ibgp.md), you implemented IBGP load balancing across prefixes received by two WAN edge routers. The load balancing worked because you did not use BGP route reflectors in your autonomous system. Like any other BGP router, BGP route reflectors send *their best routes* to their clients; in your network, the IBGP clients of the BGP route reflector receive a single path to the external prefix.

@@ -1,3 +1,6 @@
+---
+description: "Limit the number of prefixes your router accepts from a customer, and generate warnings or shut down the EBGP session when it sends too many."
+---
 # Limit the Number of Accepted BGP Prefixes
 
 Numerous global BGP routing incidents are caused by fat fingers, including those in which a BGP autonomous system starts advertising an enormous amount of BGP prefixes[^RD]. Most BGP implementations contain mechanisms that shut down BGP sessions with neighbors that advertise excessive BGP prefixes; you'll practice them in this lab exercise.

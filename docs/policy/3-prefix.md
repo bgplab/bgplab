@@ -1,3 +1,6 @@
+---
+description: "Use prefix filters to make sure your router advertises only your assigned address space to its EBGP neighbors."
+---
 # Filter Advertised Prefixes
 
 In the previous lab exercise, you [filtered prefixes advertised by your router based on the AS-path contents](2-stop-transit.md). That's the absolute minimum you should do, but it's not always enough. Every other blue moon, a network operator manages to mess up two-way redistribution and advertises hundreds of thousands of prefixes as belonging to their autonomous system. You should, therefore, filter the prefixes advertised to EBGP neighbors to ensure you advertise only the address space assigned to you.

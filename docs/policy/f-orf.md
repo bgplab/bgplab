@@ -1,3 +1,6 @@
+---
+description: "Use BGP Outbound Route Filters (ORF) to make an upstream router apply your inbound prefix list before it sends you BGP updates."
+---
 # Use Outbound Route Filters (ORF) for IP Prefixes
 
 In the [Minimize the Size of Your BGP Table](4-reduce.md) lab exercise, you learned how to configure an inbound prefix list that filters incoming BGP updates. However, filtering incoming updates seems like a waste of CPU cycles and bandwidth:

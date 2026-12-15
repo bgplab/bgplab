@@ -1,3 +1,6 @@
+---
+description: "Use the Multi-Exit Discriminator (MED) attribute to tell an upstream ISP which of your two links it should use to send you traffic."
+---
 # Use MED to Influence Incoming Traffic Flow
 
 In previous lab exercises, you used [BGP weights](1-weights.md) and [BGP local preference](5-local-preference.md) to change the BGP tables on your routers, thus changing the *outgoing traffic flow*. In this exercise, we'll change the *incoming traffic flow* with the BGP Multi-Exit Discriminator (MED) attribute.

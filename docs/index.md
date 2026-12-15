@@ -1,4 +1,5 @@
 ---
+description: "Hands-on BGP labs on a platform of your choice: EBGP and IBGP sessions, AS-path manipulation, load balancing, routing policies, and challenge labs."
 title: Labs Overview
 ---
 # Open-Source BGP Configuration Labs

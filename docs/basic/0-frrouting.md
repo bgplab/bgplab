@@ -1,3 +1,6 @@
+---
+description: "Start FRRouting routing daemons, use the vtysh configuration shell, and execute show commands on FRRouting containers or virtual machines."
+---
 # Configuring BGP on FRRouting
 
 Most networking devices[^CL] use a command-line interface (CLI) to interact with end users. The CLI usually provides **show** commands to inspect the state of the device and a configuration mode that allows the user to configure the device.

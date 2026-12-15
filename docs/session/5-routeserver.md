@@ -1,3 +1,6 @@
+---
+description: "Implement a BGP route server that distributes prefixes between ISPs at an Internet Exchange Point without changing the AS path or the BGP next hops."
+---
 # BGP Route Server in an Internet Exchange Point
 
 Internet Exchange Points (IXPs) provide a layer-2 network shared between participating Internet Service Providers (ISPs). While IP forwarding and BGP peering remain under the control of the ISPs, many IXPs offer a *route server* functionality -- participants can peer with a shared BGP daemon that distributes the participants' BGP prefixes *without modifying the AS path or BGP next hops*.

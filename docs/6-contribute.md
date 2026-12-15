@@ -1,4 +1,5 @@
 ---
+description: "Share blog posts, pointers to vendor configuration guides, lab ideas, or complete lab exercises, and learn how to use AI tools when contributing."
 title: Contributing
 ---
 # Contributing to BGP Labs

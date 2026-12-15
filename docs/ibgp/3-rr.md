@@ -1,3 +1,6 @@
+---
+description: "Replace the full mesh of IBGP sessions with BGP route reflectors and a hub-and-spoke topology of IBGP sessions."
+---
 # Use BGP Route Reflectors
 
 In the *[Build a Transit Network with IBGP](2-transit.md)* lab exercise, you learned the basics of IBGP, including the need to have a full mesh of IBGP sessions between all BGP-speaking routers in an autonomous system.

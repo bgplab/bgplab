@@ -1,3 +1,6 @@
+---
+description: "Use BGP session templates (peer groups) to configure many IBGP route reflector clients with a single set of shared neighbor parameters."
+---
 # BGP Session Templates
 
 In the _[Use BGP Route Reflectors](../ibgp/3-rr.md)_ exercise, you had to configure numerous IBGP neighbors on BGP route servers. All the neighbor configurations were identical; you had to:

@@ -1,3 +1,6 @@
+---
+description: "Use BGP weights to make your router prefer routes received from the primary ISP and use the other uplink only as a backup."
+---
 # Select Preferred EBGP Peer with Weights
 
 In the previous lab exercises, you [configured EBGP sessions](../basic/2-multihomed.md) with two routers belonging to upstream ISPs and [advertised your IPv4 prefixes to them](../basic/3-originate.md).

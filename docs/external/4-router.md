@@ -1,3 +1,6 @@
+---
+description: "The 4-router lab topology used by the labs with one or two configurable routers: two lab devices, two external BGP routers, wiring, and addressing."
+---
 # Small (4-Router) Lab Topology
 
 The exercises that have one or two configurable devices use the following 4-router lab topology:

@@ -1,3 +1,6 @@
+---
+description: "Protect EBGP sessions with the TCP Authentication Option (TCP-AO, RFC 5925), the newer replacement for MD5 passwords."
+---
 # Protect BGP Sessions with TCP Authentication Option (TCP-AO)
 
 In a previous lab we [used MD5 checksum to password-protect EBGP sessions](6-protect.md). In this one we'll implement EBGP session protection using a newer mechanism: [TCP Authentication Option defined in RFC 5925](https://datatracker.ietf.org/doc/html/rfc5925).
