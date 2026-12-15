@@ -1,32 +1,87 @@
-# Configure a BGP route server
+# Lab Title (must match the title of the docs page, README.md, mkdocs.yml, and the index pages)
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
-plugin: [ check_validate ]
-version: 26.06
-#_include: [ validate.yml ]
+version: '26.06'                        # Minimum netlab release needed to run the lab
+
+# Remove the validation-related settings if the lab has no validation tests
+#
+# check_validate: remove validation tests on older netlab releases, warn about unsupported devices
+# bgp.session:    session attributes (default_originate, allowas_in, passive, bfd...)
+# bgp.policy:     routing policy attributes (locpref, med, weight, prepend...)
+# adjust:         remove unsupported attributes from external routers (see _adjust below)
+plugin: [ bgp.session, check_validate, adjust ]
+_include: [ validate.yml ]
+# _validate_version: '26.10'            # Minimum netlab release needed for the validation tests
+
+# Configure BGP on all lab devices when the student has to modify an existing
+# BGP network. Set the module on the external group instead (the usual case)
+# when the student configures BGP on the device under test from scratch.
+#
+# module: [ bgp ]
+
+# Make BGP a valid node attribute, so you can set bgp.as on RTR (which is not
+# running the BGP module) and use it in the validation tests and lab report
+defaults.attributes.node.bgp:
 
 groups:
-  external:
-    members: []
-
-module: [ bgp ]
+  external:                             # Preconfigured routers the student doesn't touch
+    members: [ x1, x2 ]
+    module: [ bgp ]
+#
+# Hosts attached to the lab routers
+#
+# hosts:
+#   members: [ h1, h2 ]
+#   device: linux
 
 nodes:
-  rs:
+  rtr:                                  # The device you're configuring
     bgp.as: 65000
-  isp1:
+    frr.daemons: [ bgpd ]               # Start the BGP daemon on FRRouting
+  x1:
     bgp.as: 65100
-    loopback.ipv4: 192.168.100.1/24
-  isp2:
-    bgp.as: 65103
-    loopback.ipv4: 192.168.103.1/24
-  isp3:
-    bgp.as: 65107
-    loopback.ipv4: 192.168.107.1/24
-links: []
+    id: 10                              # Fixed node ID (determines the IP addresses)
+  x2:
+    bgp.as: 65101
+    id: 11
+#   loopback.ipv4: 192.168.101.1/24     # Use a custom loopback prefix (advertised in BGP)
+#   bgp.originate: [ 172.16.42.0/24 ]   # Additional prefixes advertised by the node
+#   config: [ cfg_name ]                # Custom configuration in cfg_name/<device>.j2
+#                                       # or cfg_name/<node>.<device>.j2
+
+links:
+- rtr:
+  x1:
+    bgp.default_originate: True         # bgp.session plugin: X1 advertises the default route to RTR
+- rtr-x2
+#
+# More complex links
+#
+# - rtr:
+#   x2:
+#     bgp.locpref: 200                  # bgp.policy plugin: set local preference on X2
+# - interfaces: [ x1, x2 ]
+#   bgp: False                          # No BGP session on this link
+#   prefix.ipv4: 172.16.42.0/24         # Use a fixed IPv4 prefix
+
+# Remove settings the external routers don't support and tell the user what to
+# configure manually (one entry per feature)
+_adjust:
+- nodes: [ x1 ]
+  features:
+  - key: bgp.default_originate
+    value: true
+  remove:
+  - links[0].interfaces[1].bgp
+  warning: BGP default route cannot be configured on {device} used for external routers
+  message: >-
+    netlab cannot configure BGP default route on device {device} used for
+    external routers. Configure the BGP default route on {node_list} manually
+    if you want to get printouts matching the lab exercise.
 
 message: |
-  The "NAME" lab is ready.
-  Use "netlab connect c1" to connect to your router and
-  "netlab connect u2 --show" to execute show commands on u2.
+  The "Lab Title" lab is ready. Connect to your router with "netlab connect rtr".
+# message: |
+#   The "Lab Title" lab is ready. Connect to your router with "netlab connect rtr"
+#   and use "netlab connect x1 --show" to execute show commands on X1.

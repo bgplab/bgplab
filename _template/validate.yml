@@ -1,33 +1,68 @@
+# Validate the "Lab Title" lab
+---
+# The check_validate plugin uses the 'devices' list of the first test to
+# decide whether the lab validation works on the external routers
+#
 session:
-  description: Check EBGP session with C1
+  description: Check EBGP sessions with RTR
   fail: The EBGP session with your router is not established
   pass: The EBGP session with RTR is in Established state
   devices: [ frr, eos ]
-  nodes: [ p1, p2 ]
-  plugin: bgp_neighbor(node.bgp.neighbors,'c1')
-  stop_on_error: True
+  nodes: [ x1, x2 ]
+  plugin: bgp_neighbor(node.bgp.neighbors,'rtr')
+  stop_on_error: True                   # Don't run other tests if this one fails
 
-c_pfx:
-  description: Check customer prefix advertisement
-  pass: C1 is advertising its IPv4 prefix
-  fail: C1 is not advertising its IPv4 prefix
-  nodes: [ u1, u2 ]
-  plugin: bgp_prefix(nodes.c1.bgp.advertise[0].ipv4)
+# Reference node prefixes as nodes.<node>.bgp.advertise[0].ipv4 (not bgp.originate)
+#
+pfx_x1:
+  description: Check whether X2 receives the X1 loopback prefix from RTR
+  pass: RTR propagates the X1 loopback prefix to X2
+  fail: RTR does not propagate the X1 loopback prefix to X2
+  nodes: [ x2 ]
+  plugin: bgp_prefix(nodes.x1.bgp.advertise[0].ipv4)
 
-community:
-  description: Check the community attached to EBGP update sent from C1
-  nodes: [ p2 ]
-  plugin: >-
-    bgp_prefix(
-      nodes.c1.bgp.advertise[0].ipv4,
-      peer=nodes.c1.bgp.router_id,
-      community={'community': '65304:100'})
+# Check BGP attributes of a prefix (other parameters: best=True, locpref=200, med=100...)
+#
+# community:
+#   description: Check the community RTR attaches to the X1 prefix
+#   nodes: [ x2 ]
+#   plugin: >-
+#     bgp_prefix(
+#       nodes.x1.bgp.advertise[0].ipv4,
+#       peer=nodes.rtr.bgp.router_id,
+#       community={'community': '65000:100'})
 
-best:
-  description: Check that U2 prefers the path going through U1
-  nodes: [ u2 ]
-  plugin: >-
-    bgp_prefix(
-      nodes.c1.bgp.advertise[0].ipv4,
-      peer=nodes.u1.bgp.router_id,
-      best=True)
+# Check that a prefix is NOT in the BGP table. Use 'level: warning' for tests
+# that point out suboptimal (but not invalid) configurations
+#
+# default:
+#   description: Check whether RTR propagates the default route
+#   nodes: [ x2 ]
+#   plugin: bgp_prefix('0.0.0.0/0',state='missing')
+#   pass: RTR does not propagate the default route received from X1 to X2
+#   fail: RTR propagates the default route received from X1 to X2
+#   level: warning
+
+# Wait for BGP convergence (add to a test to retry it for up to 'wait' seconds)
+#
+# converge:
+#   wait: 10
+#   wait_str: Waiting for BGP convergence
+
+# End-to-end connectivity
+#
+# ping:
+#   description: Connectivity check between H1 and H2
+#   nodes: [ h1 ]
+#   plugin: ping('h2')
+
+# Device-specific test using a show command
+#
+# path:
+#   description: Check how X1 reaches the X2 loopback
+#   nodes: [ x1 ]
+#   exec:
+#     frr: vtysh -c 'show ip route {{ hostvars.x2.loopback.ipv4 }}'
+#   valid:
+#     frr: "'{{ interfaces[0].ifname }}' in stdout"
+#   fail: X1 does not reach X2 through RTR
