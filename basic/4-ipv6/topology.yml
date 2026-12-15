@@ -1,5 +1,5 @@
 # Configure BGP for IPv6
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 plugin: [ bgp.session, check_validate, adjust ]
 

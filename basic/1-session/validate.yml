@@ -1,4 +1,5 @@
 # Check RTR-X1 EBGP session
+---
 session:
   description: Check EBGP session on ISP router
   fail: The EBGP session with your router is not established

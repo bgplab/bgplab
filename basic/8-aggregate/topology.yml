@@ -1,5 +1,6 @@
 # BGP Route Aggregation
 #
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 
 version: '25.12.03'

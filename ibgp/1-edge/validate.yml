@@ -1,4 +1,5 @@
 # Check RTR-X1 EBGP session
+---
 pfx_x2:
   description: Check whether R1 receives X2 prefix from R2
   fail: R2 is not advertising X2 prefix to R1

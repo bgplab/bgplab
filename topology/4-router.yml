@@ -1,5 +1,6 @@
 # The baseline topology for small (4-router) labs
 #
+---
 defaults.sources.extra: [ ../defaults.yml ]
 provider: external
 

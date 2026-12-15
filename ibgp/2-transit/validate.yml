@@ -1,4 +1,5 @@
 # Check RTR-X1 EBGP session
+---
 pfx_pe2_ext:
   description: Check for PE2 prefix on Ext
   fail: The PE2 prefix is not propagated to the Ext router

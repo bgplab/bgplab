@@ -1,5 +1,5 @@
 # Configuring BGP on FRRouting
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.12.03'
 

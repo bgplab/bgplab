@@ -1,5 +1,5 @@
 # Advertise IPv4 Prefixes to BGP Neighbors
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 plugin: [ bgp.session, check_validate, adjust ]
 

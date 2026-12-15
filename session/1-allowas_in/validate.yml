@@ -1,4 +1,5 @@
 # Validate the 'allowas-in' lab
+---
 ebgp_ce1:
   description: Check the EBGP sessions on CE1
   fail: The PE1-CE1 EBGP session is not established

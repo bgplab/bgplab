@@ -1,9 +1,10 @@
 # Check RTR-X1 EBGP session
+---
 session:
   description: Check EBGP session with RTR on ISP router
   fail: The EBGP session with your router is not established
   pass: The EBGP session with RTR is in Established state
-  nodes: [ x1,x2 ]
+  nodes: [ x1, x2 ]
   devices: [ frr, eos ]
   stop_on_error: True
   plugin: bgp_neighbor(node.bgp.neighbors,'rtr')

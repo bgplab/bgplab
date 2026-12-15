@@ -1,5 +1,6 @@
 # BGP Graceful Shutdown
 #
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 plugin: [ bgp.policy, adjust ]
 version: '25.12.03'

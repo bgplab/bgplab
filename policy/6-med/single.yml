@@ -1,9 +1,9 @@
 # Use MED to steer incoming traffic away from the backup link
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 name: med
 
-module: [ bgp,ospf ]
+module: [ bgp, ospf ]
 
 groups:
   isp:
@@ -31,7 +31,7 @@ links:
   name: Primary uplink
 - c1:
   x2:
-  pool: l2only              
+  pool: l2only
   name: Unused link           # Used for compliance with 4-router topology
 - x1:
   x2:
