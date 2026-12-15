@@ -5,7 +5,7 @@ defaults.sources.extra: [ ../../defaults.yml ]
 module: [ bgp ]
 plugin: [ bgp.session, check_validate ]
 
-version: 25.12.03
+version: '25.12.03'
 _include: [ validate.yml ]
 
 groups:

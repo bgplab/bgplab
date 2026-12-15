@@ -8,7 +8,7 @@ bgp.as: 65000
 bgp.advertise_loopback: False
 bgp.community: []
 
-version: 2.0.0
+version: '25.12.03'
 
 groups:
   external:

@@ -1,7 +1,7 @@
 # Configuring BGP on FRRouting
 
 defaults.sources.extra: [ ../../defaults.yml ]
-version: 25.12.03
+version: '25.12.03'
 
 # Make BGP a valid node attribute so we can configure bgp.as on the node not running BGP
 defaults.attributes.node.bgp:

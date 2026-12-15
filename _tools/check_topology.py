@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 #
 # Check that all lab topology files have a 'version' attribute with a value
-# of at least 2.0.0 (using Python version comparison rules from packaging).
+# of at least 25.12.03 (using Python version comparison rules from packaging).
+# The value has to be quoted: YAML reads an unquoted 26.10 as the float 26.1.
 #
 import os
 import sys
@@ -9,7 +10,7 @@ import fnmatch
 import pathlib
 import yaml
 
-MIN_VERSION = '2.0.0'
+MIN_VERSION = '25.12.03'
 
 def check_file(fpath: str) -> list:
   errors = []
@@ -29,7 +30,11 @@ def check_file(fpath: str) -> list:
     errors.append(f'{fpath}: missing "version" attribute')
     return errors
 
-  version_str = str(data['version'])
+  if not isinstance(data['version'], str):
+    errors.append(f'{fpath}: quote the "version" value ({data["version"]!r} is not a string)')
+    return errors
+
+  version_str = data['version']
   try:
     from packaging.version import Version
     if Version(version_str) < Version(MIN_VERSION):

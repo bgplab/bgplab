@@ -3,7 +3,7 @@
 defaults.sources.extra: [ ../../defaults.yml ]
 
 plugin: [ check_validate ]
-version: 26.06
+version: '26.06'
 _include: [ validate.yml ]
 
 module: [ bgp, ospf ]
