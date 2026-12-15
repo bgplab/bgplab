@@ -8,7 +8,7 @@
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://bgplabs.net/lb/1-ebgp/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>Load Balancing across External BGP Paths &#171; BGP Labs</title>
+  <title>Load Balancing Across External BGP Paths &#171; BGP Labs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -124,7 +124,7 @@
 </li>
             
 <li>
-    <a href="../../basic/5-redistribute/" class="dropdown-item">Redistribute IGP Information Into BGP</a>
+    <a href="../../basic/5-redistribute/" class="dropdown-item">Redistribute IGP Information into BGP</a>
 </li>
             
 <li>
@@ -212,7 +212,7 @@
     <ul class="dropdown-menu">
             
 <li>
-    <a href="./" class="dropdown-item active" aria-current="page">Load Balancing across External BGP Paths</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Load Balancing Across External BGP Paths</a>
 </li>
             
 <li>
@@ -453,7 +453,7 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
       <ul class="nav flex-column">
           
-      <li class="nav-item" data-level="1"><a href="#load-balancing-across-external-bgp-paths" class="nav-link">Load Balancing across External BGP Paths</a>
+      <li class="nav-item" data-level="1"><a href="#load-balancing-across-external-bgp-paths" class="nav-link">Load Balancing Across External BGP Paths</a>
         <ul class="nav flex-column">
       <li class="nav-item" data-level="2"><a href="#existing-bgp-configuration" class="nav-link">Existing BGP Configuration</a>
         <ul class="nav flex-column">
@@ -514,7 +514,7 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="load-balancing-across-external-bgp-paths">Load Balancing across External BGP Paths</h1>
+<h1 id="load-balancing-across-external-bgp-paths">Load Balancing Across External BGP Paths</h1>
 <p>Modern BGP implementations usually forward traffic across equal-cost external BGP paths (Equal-Cost Multipath or ECMP). Unfortunately, the default definition of the <em>equal-cost</em> paths usually includes <em>most BGP path attributes being equal</em>, and many implementations provide nerd knobs you can use to fine-tune which BGP path attributes you want to ignore when considering ECMP paths.</p>
 <p>In this lab exercise, you&rsquo;ll observe simple EBGP ECMP across parallel paths toward AS 651000 (P1 and P2) and try to configure your router to forward traffic across all paths toward AS 65001 (P1, P2, and P3).</p>
 <p><img alt="Lab topology" src="../topology-lb-ebgp.png" /></p>

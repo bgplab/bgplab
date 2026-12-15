@@ -124,7 +124,7 @@
 </li>
             
 <li>
-    <a href="../5-redistribute/" class="dropdown-item">Redistribute IGP Information Into BGP</a>
+    <a href="../5-redistribute/" class="dropdown-item">Redistribute IGP Information into BGP</a>
 </li>
             
 <li>
@@ -212,7 +212,7 @@
     <ul class="dropdown-menu">
             
 <li>
-    <a href="../../lb/1-ebgp/" class="dropdown-item">Load Balancing across External BGP Paths</a>
+    <a href="../../lb/1-ebgp/" class="dropdown-item">Load Balancing Across External BGP Paths</a>
 </li>
             
 <li>
@@ -471,7 +471,7 @@
         <ul class="nav flex-column">
         </ul>
       </li>
-      <li class="nav-item" data-level="2"><a href="#sudo" class="nav-link">To Sudo Or Not to Sudo</a>
+      <li class="nav-item" data-level="2"><a href="#sudo" class="nav-link">To Sudo or Not to Sudo</a>
         <ul class="nav flex-column">
         </ul>
       </li>
@@ -560,7 +560,7 @@ root@rtr:/# exit
 </code></pre>
 <p>After enabling the BGP daemon and restarting FRRouting, you should see the <code>bgpd</code> process in the <code>ps -ef</code> printout or the BGP daemon mentioned in the <code>sudo systemctl status frr.service</code> printout.</p>
 <h2 id="vtysh">Work with the FRRouting CLI</h2>
-<p>The FRRouting suite includes a virtual terminal shell (<em>vtysh</em>) that closely resembles the industry-standard CLI<sup id="fnref:ISC"><a class="footnote-ref" href="#fn:ISC">5</a></sup>. It must be started from the Linux command line using the <strong>vtysh</strong> command. The <code>vtysh</code> CLI must run as the root user unless you change the FRRouting permissions to allow a regular user to use it. The usual command to start the <em>vtysh</em> is thus <code>sudo vtysh</code> (but see also <a href="#sudo">To Sudo Or Not to Sudo</a>).</p>
+<p>The FRRouting suite includes a virtual terminal shell (<em>vtysh</em>) that closely resembles the industry-standard CLI<sup id="fnref:ISC"><a class="footnote-ref" href="#fn:ISC">5</a></sup>. It must be started from the Linux command line using the <strong>vtysh</strong> command. The <code>vtysh</code> CLI must run as the root user unless you change the FRRouting permissions to allow a regular user to use it. The usual command to start the <em>vtysh</em> is thus <code>sudo vtysh</code> (but see also <a href="#sudo">To Sudo or Not to Sudo</a>).</p>
 <p class="code-caption">Starting <strong>vtysh</strong> on FRRouting virtual machines<br /></p>
 <pre><code class="language-bash">rtr(bash)$ sudo vtysh
 
@@ -611,7 +611,7 @@ x1# configure
 x1(config)# router bgp 65100
 x1(config-router)#
 </code></pre>
-<h2 id="sudo">To Sudo Or Not to Sudo</h2>
+<h2 id="sudo">To Sudo or Not to Sudo</h2>
 <p>The <em>vtysh</em> usually needs to run as the <strong>root</strong> user, so you should start it with <code>sudo vtysh</code>. Unfortunately, things are never as simple as they look:</p>
 <ul>
 <li>When using SSH, you log into FRRouting virtual machines as a regular user (user <em>vagrant</em> in <em>netlab</em>-created labs) and have to use the <code>sudo</code> command to start <em>vtysh</em>.</li>

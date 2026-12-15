@@ -48,7 +48,7 @@ You have to advertise `192.168.42.0/24` -- the IP address space belonging to you
 
 BGP never originates IP prefixes without being told to do so. The usual ways to do that are:
 
-1. Redistribution of other routing information sources into BGP -- for example, redistributing directly connected subnets or OSPF routes. You'll practice that in the [Redistribute IGP Information Into BGP](5-redistribute.md) lab exercise.
+1. Redistribution of other routing information sources into BGP -- for example, redistributing directly connected subnets or OSPF routes. You'll practice that in the [Redistribute IGP Information into BGP](5-redistribute.md) lab exercise.
 2. Origination of configured prefixes, often using **network** router configuration command. This approach assumes *there's an exact match in the IP routing table*
 
 While the first method is usually used within enterprise networks that use BGP as an internal routing protocol or to connect to an MPLS/VPN service, you should have tight control over the prefixes advertised to the public Internet. Please use the second method in this lab exercise.
@@ -151,7 +151,7 @@ Displayed  3 routes and 3 total paths
 You could also do these optional exercises:
 
 * [Configure BGP for IPv6](4-ipv6.md)
-* [Redistribute IGP Information Into BGP](5-redistribute.md)
+* [Redistribute IGP Information into BGP](5-redistribute.md)
 * [Protect EBGP sessions](6-protect.md)
 * [Use BFD to Speed Up BGP Convergence](7-bfd.md)
 * [BGP route aggregation](8-aggregate.md)

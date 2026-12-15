@@ -38,7 +38,7 @@ in the <category>/<lab> directory of the repository.
 - [Configure Multiple EBGP Sessions](https://bgplabs.net/basic/2-multihomed.md): Connect a WAN edge router to two upstream ISPs with EBGP sessions and inspect the prefixes and default routes they advertise.
 - [Advertise IPv4 Prefixes to BGP Neighbors](https://bgplabs.net/basic/3-originate.md): Advertise your IPv4 address space to two upstream ISPs over EBGP sessions so the rest of the Internet can reach your site.
 - [Configure BGP for IPv6](https://bgplabs.net/basic/4-ipv6.md): Add IPv6 to a multihomed site: establish IPv6 EBGP sessions with two upstream ISPs and advertise your IPv6 prefix to them.
-- [Redistribute IGP Information Into BGP](https://bgplabs.net/basic/5-redistribute.md): Connect two sites through an MPLS/VPN provider with two-way redistribution between OSPF and BGP on the WAN edge routers.
+- [Redistribute IGP Information into BGP](https://bgplabs.net/basic/5-redistribute.md): Connect two sites through an MPLS/VPN provider with two-way redistribution between OSPF and BGP on the WAN edge routers.
 - [EBGP Sessions over IPv6 LLA Interfaces](https://bgplabs.net/basic/d-interface.md): Run EBGP sessions over IPv6 link-local addresses: specify interfaces instead of neighbors and use RFC 8950 next hops to carry IPv4 prefixes.
 
 ## Deploy BGP: Protecting BGP Sessions
@@ -66,7 +66,7 @@ in the <category>/<lab> directory of the repository.
 
 ## Deploy BGP: Load Balancing
 
-- [Load Balancing across External BGP Paths](https://bgplabs.net/lb/1-ebgp.md): Configure equal-cost multipath (ECMP) load balancing across EBGP paths, including paths through different autonomous systems.
+- [Load Balancing Across External BGP Paths](https://bgplabs.net/lb/1-ebgp.md): Configure equal-cost multipath (ECMP) load balancing across EBGP paths, including paths through different autonomous systems.
 - [EBGP Load Balancing with BGP Link Bandwidth](https://bgplabs.net/lb/2-dmz-bw.md): Use the BGP Link Bandwidth extended community to implement unequal-cost load balancing across EBGP uplinks with different bandwidths.
 - [IBGP Load Balancing with BGP Link Bandwidth](https://bgplabs.net/lb/3-ibgp.md): Extend unequal-cost load balancing based on the BGP Link Bandwidth extended community across your autonomous system with IBGP.
 - [IBGP Load Balancing with BGP Additional Paths](https://bgplabs.net/lb/4-ibgp-add-path.md): Use BGP Additional Paths to make route reflectors send multiple paths to their clients, enabling IBGP load balancing behind a route reflector.

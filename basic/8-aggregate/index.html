@@ -124,7 +124,7 @@
 </li>
             
 <li>
-    <a href="../5-redistribute/" class="dropdown-item">Redistribute IGP Information Into BGP</a>
+    <a href="../5-redistribute/" class="dropdown-item">Redistribute IGP Information into BGP</a>
 </li>
             
 <li>
@@ -212,7 +212,7 @@
     <ul class="dropdown-menu">
             
 <li>
-    <a href="../../lb/1-ebgp/" class="dropdown-item">Load Balancing across External BGP Paths</a>
+    <a href="../../lb/1-ebgp/" class="dropdown-item">Load Balancing Across External BGP Paths</a>
 </li>
             
 <li>
@@ -707,7 +707,7 @@
 <p><em>netlab</em> will configure IP addressing, OSPF routing, and EBGP sessions on your routers. If you&rsquo;re not using <em>netlab</em>, you must manually configure them.</p>
 </div>
 <h2 id="redistribute-ospf-into-bgp">Redistribute OSPF into BGP</h2>
-<p>BGP will summarize (aggregate) only prefixes already in the BGP table. Your BGP tables are currently empty (you have not configured any prefixes to advertise). Redistribute OSPF into BGP on R1 to populate the BGP table with the prefixes from the 10.42.42.0/24 address space as you did in the <a href="../5-redistribute/">Redistribute IGP Information Into BGP</a> lab exercise.</p>
+<p>BGP will summarize (aggregate) only prefixes already in the BGP table. Your BGP tables are currently empty (you have not configured any prefixes to advertise). Redistribute OSPF into BGP on R1 to populate the BGP table with the prefixes from the 10.42.42.0/24 address space as you did in the <a href="../5-redistribute/">Redistribute IGP Information into BGP</a> lab exercise.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>When you configure OSPF-to-BGP redistribution, some network devices redistribute only routes received from other OSPF routers, while other devices also redistribute local subnets on which you&rsquo;re running OSPF. This implementation difference will not impact our lab exercise but might result in slightly different printouts.</p>

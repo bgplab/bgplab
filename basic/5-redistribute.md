@@ -1,7 +1,7 @@
 ---
 description: "Connect two sites through an MPLS/VPN provider with two-way redistribution between OSPF and BGP on the WAN edge routers."
 ---
-# Redistribute IGP Information Into BGP
+# Redistribute IGP Information into BGP
 
 When using BGP to connect to the public Internet, you should advertise the minimum number of prefixes needed to make your site reachable from the Internet -- the best approach is to configure the prefixes you want to advertise as you did in the [Advertise IPv4 Prefixes to BGP Neighbors](3-originate.md) lab exercise. That makes little sense when using BGP as a generic routing protocol, for example, when connecting your sites to an MPLS/VPN service. In these scenarios, it's better to redistribute local routing information (connected subnets, static routes, and IGP routes) into the BGP table; you'll practice the route redistribution approach in this exercise.
 

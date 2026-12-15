@@ -124,7 +124,7 @@
 </li>
             
 <li>
-    <a href="../../basic/5-redistribute/" class="dropdown-item">Redistribute IGP Information Into BGP</a>
+    <a href="../../basic/5-redistribute/" class="dropdown-item">Redistribute IGP Information into BGP</a>
 </li>
             
 <li>
@@ -212,7 +212,7 @@
     <ul class="dropdown-menu">
             
 <li>
-    <a href="../1-ebgp/" class="dropdown-item">Load Balancing across External BGP Paths</a>
+    <a href="../1-ebgp/" class="dropdown-item">Load Balancing Across External BGP Paths</a>
 </li>
             
 <li>
@@ -626,7 +626,7 @@ AS Path Attributes: Or-ID - Originator ID, C-LST - Cluster List, LL Nexthop - Li
 <h2 id="configuration-tasks">Configuration Tasks</h2>
 <p>To implement unequal-cost multipathing, you have to:</p>
 <ul>
-<li>Configure ECMP load balancing for EBGP paths (see the <a href="../1-ebgp/">Load Balancing across External BGP Paths</a> exercise for more details).</li>
+<li>Configure ECMP load balancing for EBGP paths (see the <a href="../1-ebgp/">Load Balancing Across External BGP Paths</a> exercise for more details).</li>
 <li>Make both paths toward 10.1.3.0/24 equal from the BGP path selection perspective. Use an inbound route map to remove the MED attribute from incoming updates or set MED in all incoming updates to the same value. Alternatively, some platforms allow you to tweak the BGP route selection algorithm to ignore MED values.</li>
 <li>Set the BGP link bandwidth extended community on incoming BGP updates received from AS 65100 to influence the unequal-cost multipathing load-balancing ratio. That community is usually set in an inbound route map; some platforms allow you to set the default value per BGP neighbor.</li>
 <li>Enable BGP UCMP and configure your router to use the BGP link bandwidth community to calculate the relative amount of traffic sent over each link.</li>

@@ -124,7 +124,7 @@
 </li>
             
 <li>
-    <a href="../5-redistribute/" class="dropdown-item">Redistribute IGP Information Into BGP</a>
+    <a href="../5-redistribute/" class="dropdown-item">Redistribute IGP Information into BGP</a>
 </li>
             
 <li>
@@ -212,7 +212,7 @@
     <ul class="dropdown-menu">
             
 <li>
-    <a href="../../lb/1-ebgp/" class="dropdown-item">Load Balancing across External BGP Paths</a>
+    <a href="../../lb/1-ebgp/" class="dropdown-item">Load Balancing Across External BGP Paths</a>
 </li>
             
 <li>
@@ -599,7 +599,7 @@
 <p>You have to advertise <code>192.168.42.0/24</code> &ndash; the IP address space belonging to your organization &ndash; to the upstream providers.</p>
 <p>BGP never originates IP prefixes without being told to do so. The usual ways to do that are:</p>
 <ol>
-<li>Redistribution of other routing information sources into BGP &ndash; for example, redistributing directly connected subnets or OSPF routes. You&rsquo;ll practice that in the <a href="../5-redistribute/">Redistribute IGP Information Into BGP</a> lab exercise.</li>
+<li>Redistribution of other routing information sources into BGP &ndash; for example, redistributing directly connected subnets or OSPF routes. You&rsquo;ll practice that in the <a href="../5-redistribute/">Redistribute IGP Information into BGP</a> lab exercise.</li>
 <li>Origination of configured prefixes, often using <strong>network</strong> router configuration command. This approach assumes <em>there&rsquo;s an exact match in the IP routing table</em></li>
 </ol>
 <p>While the first method is usually used within enterprise networks that use BGP as an internal routing protocol or to connect to an MPLS/VPN service, you should have tight control over the prefixes advertised to the public Internet. Please use the second method in this lab exercise.</p>
@@ -688,7 +688,7 @@ Displayed  3 routes and 3 total paths
 <p>You could also do these optional exercises:</p>
 <ul>
 <li><a href="../4-ipv6/">Configure BGP for IPv6</a></li>
-<li><a href="../5-redistribute/">Redistribute IGP Information Into BGP</a></li>
+<li><a href="../5-redistribute/">Redistribute IGP Information into BGP</a></li>
 <li><a href="../6-protect/">Protect EBGP sessions</a></li>
 <li><a href="../7-bfd/">Use BFD to Speed Up BGP Convergence</a></li>
 <li><a href="../8-aggregate/">BGP route aggregation</a></li>
