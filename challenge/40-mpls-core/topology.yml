@@ -1,7 +1,7 @@
 # BGP-Free Core in a Transit Network
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
-version: 25.12.03
+version: '25.12.03'
 
 groups:
   external:

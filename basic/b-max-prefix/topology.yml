@@ -1,7 +1,7 @@
 # Limit the Number of Accepted BGP Prefixes
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
-version: 2.0.0
+version: '25.12.03'
 
 module: [ bgp ]
 

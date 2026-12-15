@@ -4,7 +4,7 @@ defaults.sources.extra: [ ../../defaults.yml ]
 
 plugin: [ bgp.policy ]
 
-version: 2.0.0
+version: '25.12.03'
 
 groups:
   external:

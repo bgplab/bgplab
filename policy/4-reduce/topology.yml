@@ -1,7 +1,7 @@
 # Minimize the Size of Your BGP Table
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
-version: 26.06
+version: '26.06'
 
 _include: [ validate.yml ]
 

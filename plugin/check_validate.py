@@ -3,16 +3,19 @@ import os
 from netsim import __version__
 from netsim.utils import log
 from box import Box
+from packaging.version import Version
 
 def init(topology: Box) -> None:
-  if __version__ < '1.8.3':
+  if Version(__version__) < Version('1.8.3'):
     log.fatal('BGP labs require netlab version 1.8.3 or higher')
 
   if not topology.get('validate',None):
     return
 
   v_version = topology.get('_validate_version','1.8.3')
-  if __version__ >= v_version:
+  # Compare release numbers, not strings ('1.10' > '1.9'). str() also accepts
+  # unquoted values that YAML reads as floats, but 26.10 becomes 26.1, so quote them
+  if Version(__version__) >= Version(str(v_version)):
     return
 
   topology.pop('validate',None)

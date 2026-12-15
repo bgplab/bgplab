@@ -36,7 +36,7 @@ There is no application code to build; the "code" is YAML topologies, Jinja2 tem
 
 ### Running a lab
 
-Requirements: netlab (2.0 or later; recent release recommended — some labs set a higher `version:`), plus Docker/containerlab (default provider `clab`) or libvirt/VirtualBox. See `docs/1-setup.md`.
+Requirements: netlab (25.12.03 or later; recent release recommended — some labs set a higher `version:`), plus Docker/containerlab (default provider `clab`) or libvirt/VirtualBox. See `docs/1-setup.md`.
 
 ```bash
 cd basic/1-session        # any lab directory
@@ -66,7 +66,7 @@ mkdocs build                         # writes the site to _html/
 `.pre-commit-config.yaml` runs:
 
 - `yamllint` (config in `.yamllint`: 120-char lines, non-indented sequences, `truthy` disabled)
-- `python3 _tools/check_topology.py` — every `topology.yml` must have `version:` ≥ 2.0.0
+- `python3 _tools/check_topology.py` — every `topology.yml` must have a quoted `version:` value ≥ 25.12.03
 
 Run them manually before proposing changes:
 
@@ -90,7 +90,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a single charac
    - First line: a comment with the lab title (must match the docs title).
    - `defaults.sources.extra: [ ../../defaults.yml ]`
    - `plugin: [ check_validate, ... ]` (add `adjust`, `bgp.session`, `bgp.policy`, etc. as needed).
-   - `version:` — the minimum netlab release the lab needs (≥ 2.0.0).
+   - `version:` — the minimum netlab release the lab needs (≥ 25.12.03). Quote the value: unquoted, YAML reads `26.10` as the float `26.1`.
    - `_include: [ validate.yml ]` when you have validation tests.
    - `groups.external.members` — the routers the student does **not** configure (preconfigured by netlab).
    - Use **netlab features** (`bgp.*` attributes, `frr.daemons`, `bgp.session`/`bgp.policy` plugins) instead of custom configuration templates whenever possible. When a feature isn't supported on every external-router device, use `_adjust` to remove it and warn the user.

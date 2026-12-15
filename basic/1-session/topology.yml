@@ -7,7 +7,7 @@ defaults.attributes.node.bgp:
 
 plugin: [ bgp.session, check_validate, adjust ]
 
-version: 25.12.03
+version: '25.12.03'
 _include: [ validate.yml ]
 
 groups:

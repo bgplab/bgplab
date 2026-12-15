@@ -5,7 +5,7 @@ plugin: [ bgp.session, check_validate, adjust ]
 
 module: [ bgp ]
 
-version: 2.0.0
+version: '25.12.03'
 _include: [ validate.yml ]
 
 groups:
