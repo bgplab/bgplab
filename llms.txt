@@ -10,117 +10,117 @@ in the <category>/<lab> directory of the repository.
 
 ## Home
 
-- [Labs Overview](https://bgplabs.net/index.md): This series of BGP hands-on labs will help you master numerous aspects of EBGP, IBGP, and BGP routing policy configuration on a platform of your choice, including:
-- [Labs by BGP Attributes and Technologies](https://bgplabs.net/2-labs-by-technology.md): This page contains the alphabetical list of BGP attributes and technologies and the labs you can use to practice them:
-- [Upcoming Labs](https://bgplabs.net/3-upcoming.md): You can already enjoy dozens of lab exercises, but there are still things worth developing, for example:
-- [Contributing](https://bgplabs.net/6-contribute.md): Found a great blog post explaining the BGP feature you practiced in a lab exercise? Figured out where your favorite vendor hid the BGP configuration guide? Have an idea for a lab scenario (or, even better, a working lab topology)? Please share it wit...
-- [About the Project](https://bgplabs.net/99-about.md): In the early 1990s, I managed to persuade the powers that be within Cisco's European training organization that they needed a deep-dive BGP course, resulting in a three-day (later extended to five days) Advanced BGP Configuration and Troubleshooting...
+- [Labs Overview](https://bgplabs.net/index.md): Hands-on BGP labs on a platform of your choice: EBGP and IBGP sessions, AS-path manipulation, load balancing, routing policies, and challenge labs.
+- [Labs by BGP Attributes and Technologies](https://bgplabs.net/2-labs-by-technology.md): An alphabetical list of BGP attributes and technologies, from address families to weights, with the lab exercises you can use to practice them.
+- [Upcoming Labs](https://bgplabs.net/3-upcoming.md): Lab exercises we're still working on: controlling inbound traffic, BGP in Service Provider networks, advanced scenarios, and MPLS with BGP.
+- [Contributing](https://bgplabs.net/6-contribute.md): Share blog posts, pointers to vendor configuration guides, lab ideas, or complete lab exercises, and learn how to use AI tools when contributing.
+- [About the Project](https://bgplabs.net/99-about.md): The story behind the Open-Source BGP Configuration Labs: from a 1990s deep-dive BGP course to hands-on labs built with netlab.
 
 ## Installation
 
-- [Installation and Setup](https://bgplabs.net/1-setup.md): It's easiest to use the BGP labs with netlab. Still, you can use most of them (potentially with slightly reduced functionality) with any other virtual lab environment or on physical gear.
-- [Use GitHub Codespaces](https://bgplabs.net/4-codespaces.md): You can run BGP labs in (free) GitHub codespaces; all you need is a GitHub account:
-- [Additional Tools](https://bgplabs.net/5-tools.md): netlab can start additional tools after starting the lab topology. For example, you could:
+- [Installation and Setup](https://bgplabs.net/1-setup.md): Install netlab, select the network devices and the virtualization environment for your BGP labs, and set the devices used in all lab exercises.
+- [Use GitHub Codespaces](https://bgplabs.net/4-codespaces.md): Run the BGP labs in a free GitHub codespace: create the codespace, select the lab devices, start a lab, and clean up when you're done.
+- [Additional Tools](https://bgplabs.net/5-tools.md): Start extra tools with your labs: Graphite to display the topology, Edgeshark to capture traffic, network-xray to view BGP tables, and SuzieQ.
 
 ## Installation: Custom Lab Infrastructure
 
-- [Manual Setup](https://bgplabs.net/external/index.md): You don't have to use netlab to create your labs; you can build them with any other tool, or use physical devices or a mix of physical- and virtual devices.
-- [Small (4-Router) Lab Topology](https://bgplabs.net/external/4-router.md): The exercises that have one or two configurable devices use the following 4-router lab topology:
+- [Manual Setup](https://bgplabs.net/external/index.md): Build the BGP labs without netlab: use the lab wiring tables, and configure the external BGP routers and the initial device configurations yourself.
+- [Small (4-Router) Lab Topology](https://bgplabs.net/external/4-router.md): The 4-router lab topology used by the labs with one or two configurable routers: two lab devices, two external BGP routers, wiring, and addressing.
 
 ## Deploy BGP
 
-- [Overview](https://bgplabs.net/basic/index.md): The first set of the BGP labs focuses on the basics:
+- [Overview](https://bgplabs.net/basic/index.md): Lab exercises covering the BGP basics: EBGP sessions, IPv4 and IPv6 prefixes, session protection, IBGP, AS-path manipulation, and load balancing.
 
 ## Deploy BGP: Setting Up BGP
 
-- [Configuring BGP on FRRouting](https://bgplabs.net/basic/0-frrouting.md): Most networking devices use a command-line interface (CLI) to interact with end users. The CLI usually provides show commands to inspect the state of the device and a configuration mode that allows the user to configure the device.
-- [Configure a Single EBGP Session](https://bgplabs.net/basic/1-session.md): We'll start with the simplest possible scenario: configure an EBGP session between your device and an upstream router (X1).
-- [Configure Multiple EBGP Sessions](https://bgplabs.net/basic/2-multihomed.md): Now that you know how to configure an EBGP session, let's move on to a more realistic scenario: you have a site with a WAN edge router connected to two upstream ISPs, and you're running EBGP with them.
-- [Advertise IPv4 Prefixes to BGP Neighbors](https://bgplabs.net/basic/3-originate.md): In the previous lab exercise, you configured EBGP sessions with two routers belonging to upstream ISPs. Now it's time to advertise your address space (IPv4 prefixes) to them so you'll start receiving some traffic.
-- [Configure BGP for IPv6](https://bgplabs.net/basic/4-ipv6.md): In the previous lab exercises, you configured EBGP sessions with two upstream ISPs and advertised IPv4 prefixes to them. Now, let's add IPv6 to the mix.
-- [Redistribute IGP Information Into BGP](https://bgplabs.net/basic/5-redistribute.md): When using BGP to connect to the public Internet, you should advertise the minimum number of prefixes needed to make your site reachable from the Internet -- the best approach is to configure the prefixes you want to advertise as you did in the Adver...
-- [EBGP Sessions over IPv6 LLA Interfaces](https://bgplabs.net/basic/d-interface.md): BGP needs TCP sessions to run, and every TCP session needs a remote IP address to be established. That's why we always had to configure the IPv4 or IPv6 addresses of the BGP neighbors.
+- [Configuring BGP on FRRouting](https://bgplabs.net/basic/0-frrouting.md): Start FRRouting routing daemons, use the vtysh configuration shell, and execute show commands on FRRouting containers or virtual machines.
+- [Configure a Single EBGP Session](https://bgplabs.net/basic/1-session.md): Start with the simplest possible BGP scenario: configure a single EBGP session between your router and an upstream ISP router.
+- [Configure Multiple EBGP Sessions](https://bgplabs.net/basic/2-multihomed.md): Connect a WAN edge router to two upstream ISPs with EBGP sessions and inspect the prefixes and default routes they advertise.
+- [Advertise IPv4 Prefixes to BGP Neighbors](https://bgplabs.net/basic/3-originate.md): Advertise your IPv4 address space to two upstream ISPs over EBGP sessions so the rest of the Internet can reach your site.
+- [Configure BGP for IPv6](https://bgplabs.net/basic/4-ipv6.md): Add IPv6 to a multihomed site: establish IPv6 EBGP sessions with two upstream ISPs and advertise your IPv6 prefix to them.
+- [Redistribute IGP Information Into BGP](https://bgplabs.net/basic/5-redistribute.md): Connect two sites through an MPLS/VPN provider with two-way redistribution between OSPF and BGP on the WAN edge routers.
+- [EBGP Sessions over IPv6 LLA Interfaces](https://bgplabs.net/basic/d-interface.md): Run EBGP sessions over IPv6 link-local addresses: specify interfaces instead of neighbors and use RFC 8950 next hops to carry IPv4 prefixes.
 
 ## Deploy BGP: Protecting BGP Sessions
 
-- [MD5 Passwords and GTSM](https://bgplabs.net/basic/6-protect.md): Now that you know how to configure EBGP sessions let's see how you can make it harder for someone to mess them up. Two mechanisms are commonly used to protect EBGP sessions (or the control plane/CPU of the router running them):
-- [TCP Autentication Option (TCP-AO)](https://bgplabs.net/basic/9-ao.md): In a previous lab we used MD5 checksum to password-protect EBGP sessions. In this one we'll implement EBGP session protection using a newer mechanism: TCP Authentication Option defined in RFC 5925.
-- [Limit the Number of Accepted BGP Prefixes](https://bgplabs.net/basic/b-max-prefix.md): Numerous global BGP routing incidents are caused by fat fingers, including those in which a BGP autonomous system starts advertising an enormous amount of BGP prefixes.
+- [MD5 Passwords and GTSM](https://bgplabs.net/basic/6-protect.md): Protect EBGP sessions with the Generalized TTL Security Mechanism (GTSM) on one uplink and MD5 passwords on the other.
+- [TCP Autentication Option (TCP-AO)](https://bgplabs.net/basic/9-ao.md): Protect EBGP sessions with the TCP Authentication Option (TCP-AO, RFC 5925), the newer replacement for MD5 passwords.
+- [Limit the Number of Accepted BGP Prefixes](https://bgplabs.net/basic/b-max-prefix.md): Limit the number of prefixes your router accepts from a customer, and generate warnings or shut down the EBGP session when it sends too many.
 
 ## Deploy BGP: BGP in Larger Networks
 
-- [Establish an IBGP Session](https://bgplabs.net/ibgp/1-edge.md): The Setting Up BGP lab exercises covered the simplest possible scenario: your site has a single WAN edge router running BGP with one or more upstream Internet Service Providers (ISPs).
-- [Build a Transit Network with IBGP](https://bgplabs.net/ibgp/2-transit.md): In the Establish an IBGP Session Between WAN Edge Routers lab exercise, you built a simple network with two adjacent BGP routers. In this exercise, you'll explore the impact of adding a core router between edge routers running BGP.
-- [Use BGP Route Reflectors](https://bgplabs.net/ibgp/3-rr.md): In the Build a Transit Network with IBGP lab exercise, you learned the basics of IBGP, including the need to have a full mesh of IBGP sessions between all BGP-speaking routers in an autonomous system.
-- [BGP Session Templates](https://bgplabs.net/session/6-templates.md): In the Use BGP Route Reflectors exercise, you had to configure numerous IBGP neighbors on BGP route servers. All the neighbor configurations were identical; you had to:
-- [BGP Policy Templates](https://bgplabs.net/session/7-policy.md): Finishing at least some of the BGP routing policies exercises probably made you realize how many nerd knobs one can attach to a BGP neighbor.
-- [Dynamic BGP Peers](https://bgplabs.net/session/9-dynamic.md): Unless you have a fully automated network provisioning system, configuring BGP neighbors on routers with hundreds or thousands of neighbors can become cumbersome.
+- [Establish an IBGP Session](https://bgplabs.net/ibgp/1-edge.md): Add a second WAN edge router to your site, connect the edge routers with IBGP, and make sure traffic toward each ISP uses the direct uplink.
+- [Build a Transit Network with IBGP](https://bgplabs.net/ibgp/2-transit.md): Add a core router between two BGP edge routers and discover why every router in the forwarding path of a transit network needs IBGP sessions.
+- [Use BGP Route Reflectors](https://bgplabs.net/ibgp/3-rr.md): Replace the full mesh of IBGP sessions with BGP route reflectors and a hub-and-spoke topology of IBGP sessions.
+- [BGP Session Templates](https://bgplabs.net/session/6-templates.md): Use BGP session templates (peer groups) to configure many IBGP route reflector clients with a single set of shared neighbor parameters.
+- [BGP Policy Templates](https://bgplabs.net/session/7-policy.md): Use BGP policy templates to apply a consistent set of routing policy settings (filters, communities) to many EBGP neighbors.
+- [Dynamic BGP Peers](https://bgplabs.net/session/9-dynamic.md): Configure dynamic EBGP and IBGP peers on a hub router so it accepts BGP sessions from any neighbor within a specified IP prefix.
 
 ## Deploy BGP: Manipulate AS Path
 
-- [Reuse a BGP AS Number Across Multiple Sites](https://bgplabs.net/session/1-allowas_in.md): In the Redistribute IGP Information Into BGP exercise, you practiced using BGP with a service provider offering MPLS/VPN services.
-- [Fix AS-Path in Environments Reusing BGP AS Numbers](https://bgplabs.net/session/2-asoverride.md): In the previous lab exercise exercise, you connected multiple sites using the same BGP AS number to a Service Provider network. While that works, it does require the customers to configure BGP nerd knobs that might not be supported on all devices.
-- [Use Multiple AS Numbers on the Same Router](https://bgplabs.net/session/3-localas.md): Some end-customers want to run BGP with their Internet Service Providers (ISPs) without acquiring a public BGP AS number. In such cases, ISPs might allocate a private BGP AS number to them.
-- [Remove Private BGP AS Numbers from the AS Path](https://bgplabs.net/session/4-removeprivate.md): Some end customers use private BGP AS numbers when running BGP with their Internet Service Providers (ISPs). Those AS numbers should not appear in the BGP AS path when the ISP advertises those prefixes to its peers and upstream providers.
-- [BGP Route Server in an Internet Exchange Point](https://bgplabs.net/session/5-routeserver.md): Internet Exchange Points (IXPs) provide a layer-2 network shared between participating Internet Service Providers (ISPs).
+- [Reuse a BGP AS Number Across Multiple Sites](https://bgplabs.net/session/1-allowas_in.md): Connect multiple sites using the same BGP AS number through an MPLS/VPN provider and make your routers accept their own AS number in the AS path.
+- [Fix AS-Path in Environments Reusing BGP AS Numbers](https://bgplabs.net/session/2-asoverride.md): Configure AS-path override on provider edge routers to replace the AS number reused at multiple customer sites with the provider AS number.
+- [Use Multiple AS Numbers on the Same Router](https://bgplabs.net/session/3-localas.md): Use the local AS feature to present a different BGP AS number to each upstream ISP when they assign you different private AS numbers.
+- [Remove Private BGP AS Numbers from the AS Path](https://bgplabs.net/session/4-removeprivate.md): Remove the private BGP AS numbers of your customers from the AS path the ISP advertises to its EBGP peers and upstream providers.
+- [BGP Route Server in an Internet Exchange Point](https://bgplabs.net/session/5-routeserver.md): Implement a BGP route server that distributes prefixes between ISPs at an Internet Exchange Point without changing the AS path or the BGP next hops.
 
 ## Deploy BGP: Load Balancing
 
-- [Load Balancing across External BGP Paths](https://bgplabs.net/lb/1-ebgp.md): Modern BGP implementations usually forward traffic across equal-cost external BGP paths (Equal-Cost Multipath or ECMP).
-- [EBGP Load Balancing with BGP Link Bandwidth](https://bgplabs.net/lb/2-dmz-bw.md): In the previous exercise, you configured Equal-Cost Multipathing (ECMP) between EBGP paths. ECMP results in your router sending approximately the same amount of traffic across all equal-cost links.
-- [IBGP Load Balancing with BGP Link Bandwidth](https://bgplabs.net/lb/3-ibgp.md): In the previous lab exercise, you used the BGP Link Bandwidth extended community to implement unequal-cost load balancing across multiple links connected to the same router.
-- [IBGP Load Balancing with BGP Additional Paths](https://bgplabs.net/lb/4-ibgp-add-path.md): In the previous lab exercise, you implemented IBGP load balancing across prefixes received by two WAN edge routers. The load balancing worked because you did not use BGP route reflectors in your autonomous system.
+- [Load Balancing across External BGP Paths](https://bgplabs.net/lb/1-ebgp.md): Configure equal-cost multipath (ECMP) load balancing across EBGP paths, including paths through different autonomous systems.
+- [EBGP Load Balancing with BGP Link Bandwidth](https://bgplabs.net/lb/2-dmz-bw.md): Use the BGP Link Bandwidth extended community to implement unequal-cost load balancing across EBGP uplinks with different bandwidths.
+- [IBGP Load Balancing with BGP Link Bandwidth](https://bgplabs.net/lb/3-ibgp.md): Extend unequal-cost load balancing based on the BGP Link Bandwidth extended community across your autonomous system with IBGP.
+- [IBGP Load Balancing with BGP Additional Paths](https://bgplabs.net/lb/4-ibgp-add-path.md): Use BGP Additional Paths to make route reflectors send multiple paths to their clients, enabling IBGP load balancing behind a route reflector.
 
 ## Deploy BGP: Other Useful Topics
 
-- [Use BGP Timers and BFD to Speed Up BGP Convergence](https://bgplabs.net/basic/7-bfd.md): Out-of-the-box EBGP is notoriously slow to converge -- it can take up to three minutes to detect a failed EBGP neighbor. It's possible to tweak BGP timers to detect a failed neighbor in a few seconds.
-- [BGP Route Aggregation](https://bgplabs.net/basic/8-aggregate.md): In the Advertise IPv4 Prefixes to BGP Neighbors, you configured a router to advertise the IP prefix assigned to your site unconditionally.
-- [Advertise Default Route in BGP](https://bgplabs.net/basic/c-default-route.md): In environments without a reliable link-layer failure detection mechanism, you might rely on a routing protocol (and BFD) to detect link failures.
-- [Running EBGP Across a Firewall](https://bgplabs.net/basic/e-ebgp-multihop.md): Sometimes, you have to exchange BGP prefixes across a path containing intermediate devices not running BGP.
-- [Passive BGP Sessions](https://bgplabs.net/session/8-passive.md): BGP routers continuously try to establish TCP sessions (and start the BGP protocol) with the configured neighbors.
+- [Use BGP Timers and BFD to Speed Up BGP Convergence](https://bgplabs.net/basic/7-bfd.md): Detect failed EBGP neighbors faster: tune BGP timers to detect a failure within 10 seconds, then use BFD to do it in about a second.
+- [BGP Route Aggregation](https://bgplabs.net/basic/8-aggregate.md): Use BGP route aggregation to advertise a site prefix only when the WAN edge router has at least one more-specific route to it.
+- [Advertise Default Route in BGP](https://bgplabs.net/basic/c-default-route.md): Advertise the default route to a BGP neighbor and use an outbound filter to stop sending it the rest of your BGP table.
+- [Running EBGP Across a Firewall](https://bgplabs.net/basic/e-ebgp-multihop.md): Establish a multihop EBGP session across a firewall between a campus core router and a WAN edge router, and advertise the campus prefix over it.
+- [Passive BGP Sessions](https://bgplabs.net/session/8-passive.md): Make a hub BGP router passive so it accepts BGP sessions but never initiates them, and observe its view of neighbors that shut down their sessions.
 
 ## Routing Policies
 
-- [Overview](https://bgplabs.net/policy/index.md): These lab exercises will help you master the essential tools you can use in BGP routing policies. You will also be able to practice creating more complex routing policies.
+- [Overview](https://bgplabs.net/policy/index.md): Lab exercises covering BGP routing policies: filter BGP updates, adjust outgoing traffic, influence incoming traffic, and build complex policies.
 
 ## Routing Policies: Route Filters
 
-- [Filter Transit Routes](https://bgplabs.net/policy/2-stop-transit.md): In the previous lab exercises, you configured EBGP sessions with two routers belonging to upstream ISPs.
-- [Filter Advertised Prefixes](https://bgplabs.net/policy/3-prefix.md): In the previous lab exercise, you filtered prefixes advertised by your router based on the AS-path contents. That's the absolute minimum you should do, but it's not always enough.
-- [Minimize the Size of Your BGP Table](https://bgplabs.net/policy/4-reduce.md): In the previous lab exercises, you established EBGP sessions with two upstream Service Providers, accepted all routes they were willing to send you, and let your router do its magic selecting the best BGP routes.
-- [Using No-Export Community to Filter Transit Routes](https://bgplabs.net/policy/d-no-export.md): RFC 1997 defined several well-known BGP communities recognized by almost all BGP implementations. One of them is the NO_EXPORT community, defined as:
-- [Use Outbound Route Filters (ORF) for IP Prefixes](https://bgplabs.net/policy/f-orf.md): In the Minimize the Size of Your BGP Table lab exercise, you learned how to configure an inbound prefix list that filters incoming BGP updates. However, filtering incoming updates seems like a waste of CPU cycles and bandwidth:
+- [Filter Transit Routes](https://bgplabs.net/policy/2-stop-transit.md): Stop your multihomed site from becoming a transit network between two ISPs by filtering the routes it advertises based on the AS path.
+- [Filter Advertised Prefixes](https://bgplabs.net/policy/3-prefix.md): Use prefix filters to make sure your router advertises only your assigned address space to its EBGP neighbors.
+- [Minimize the Size of Your BGP Table](https://bgplabs.net/policy/4-reduce.md): Use inbound filters to shrink your BGP table: accept only the default routes and the prefixes originated by the secondary ISP.
+- [Using No-Export Community to Filter Transit Routes](https://bgplabs.net/policy/d-no-export.md): Attach the well-known NO_EXPORT community to routes received from upstream ISPs to stop leaking transit routes between them.
+- [Use Outbound Route Filters (ORF) for IP Prefixes](https://bgplabs.net/policy/f-orf.md): Use BGP Outbound Route Filters (ORF) to make an upstream router apply your inbound prefix list before it sends you BGP updates.
 
 ## Routing Policies: Outgoing (Egress) Traffic
 
-- [Select Preferred EBGP Peer with Weights](https://bgplabs.net/policy/1-weights.md): In the previous lab exercises, you configured EBGP sessions with two routers belonging to upstream ISPs and advertised your IPv4 prefixes to them.
-- [Select Preferred Uplink with BGP Local Preference](https://bgplabs.net/policy/5-local-preference.md): In a previous lab exercise, you used BGP weights to prefer a high-speed uplink over a low-speed uplink. That worked well because you had both links attached to the same router.
+- [Select Preferred EBGP Peer with Weights](https://bgplabs.net/policy/1-weights.md): Use BGP weights to make your router prefer routes received from the primary ISP and use the other uplink only as a backup.
+- [Select Preferred Uplink with BGP Local Preference](https://bgplabs.net/policy/5-local-preference.md): Use BGP local preference to make all routers in a site with two WAN edge routers prefer the high-speed uplink.
 
 ## Routing Policies: Incoming (Ingress) Traffic
 
-- [Use MED to Influence Incoming Traffic Flow](https://bgplabs.net/policy/6-med.md): In previous lab exercises, you used BGP weights and BGP local preference to change the BGP tables on your routers, thus changing the outgoing traffic flow.
-- [Use AS-Path Prepending to Influence Incoming Traffic Flow](https://bgplabs.net/policy/7-prepend.md): In the previous lab exercises, you used BGP Multi-Exit Discriminator to tell routers in an adjacent autonomous system which link(s) you prefer. That approach no longer works if your BGP router has connections to multiple upstream autonomous systems.
-- [Attach BGP Communities to Outgoing BGP Updates](https://bgplabs.net/policy/8-community-attach.md): In previous lab exercises, you figured out how to nudge an adjacent network to prefer one of the links with the Multi-Exit Discriminator attribute, and how to push a bit harder with AS path prepending.
-- [Resolve BGP Wedgies](https://bgplabs.net/policy/e-wedgies.md): In the Attach BGP Communities to Outgoing BGP Updates exercise, you've learned how to use BGP communities to tell Internet Service Providers to reduce BGP local preference on their end because you want to use a connection as a backup link.
-- [Use Disaggregated Prefixes to Select the Primary Link](https://bgplabs.net/policy/b-disaggregate.md): Previous lab exercises in the Influencing Incoming (Ingress) Traffic Flow part of the BGP Routing Policies section described various mechanisms you can use to try to influence the inbound traffic flow.
+- [Use MED to Influence Incoming Traffic Flow](https://bgplabs.net/policy/6-med.md): Use the Multi-Exit Discriminator (MED) attribute to tell an upstream ISP which of your two links it should use to send you traffic.
+- [Use AS-Path Prepending to Influence Incoming Traffic Flow](https://bgplabs.net/policy/7-prepend.md): Use AS-path prepending to influence the incoming traffic flow of a site connected to two different upstream ISPs.
+- [Attach BGP Communities to Outgoing BGP Updates](https://bgplabs.net/policy/8-community-attach.md): Attach BGP communities to outgoing updates to make an upstream ISP lower its local preference when AS-path prepending isn't enough.
+- [Resolve BGP Wedgies](https://bgplabs.net/policy/e-wedgies.md): Explore BGP wedgies (RFC 4264), the unintended stable states of BGP routing, in a two-tier ISP topology, and push the network out of one.
+- [Use Disaggregated Prefixes to Select the Primary Link](https://bgplabs.net/policy/b-disaggregate.md): Select the primary link for incoming traffic by advertising a summary prefix over the backup link and more-specific prefixes over the primary one.
 
 ## Routing Policies: More Complex Routing Policies
 
-- [Use BGP Communities in Routing Policies](https://bgplabs.net/policy/9-community-use.md): In the previous lab exercise, you set a BGP community on outbound updates to tell the upstream ISP to reduce its local preference.
-- [BGP Local Preference in a Complex Routing Policy](https://bgplabs.net/policy/a-locpref-route-map.md): In a previous lab exercise, you used BGP local preference to prefer a high-speed uplink over a low-speed uplink. That approach works well if you leave the backup link idle while the primary link is operational.
+- [Use BGP Communities in Routing Policies](https://bgplabs.net/policy/9-community-use.md): Implement the ISP side of a community-based routing policy: set BGP local preference based on the communities attached to customer routes.
+- [BGP Local Preference in a Complex Routing Policy](https://bgplabs.net/policy/a-locpref-route-map.md): Use BGP local preference in a routing policy that sends traffic for one ISP over the backup link and all other traffic over the primary uplink.
 
 ## Challenges
 
-- [BGP Graceful Shutdown](https://bgplabs.net/challenge/03-graceful-shutdown.md): Imagine you have to perform maintenance of the primary uplink of your mission-critical site.
-- [Stop the Propagation of Configuration Errors](https://bgplabs.net/challenge/04-block-fat-fingers.md): Nobody is perfect, including the networking engineers configuring BGP in your customers' networks. Still, it's your job as a responsible Internet Service Provider to filter the results of those mistakes before they reach the wider Internet.
-- [Merge Networks Using Different BGP AS Numbers](https://bgplabs.net/challenge/20-merge-as.md): When dealing with the networking aspects of mergers and acquisitions, you might encounter a scenario in which you'll have to merge two networks running BGP:
-- [Minimize the Forwarding Table on BGP Routers](https://bgplabs.net/challenge/30-reduce-fib.md): The global Internet BGP routing table has close to a million entries, and even though most of them would be reachable from the same small set of exit points from your network, you still have to store them in the forwarding tables of your routers, mak...
-- [BGP-Free Core in a Transit Network](https://bgplabs.net/challenge/40-mpls-core.md): In the Build a Transit Network with IBGP lab exercise, you discovered why you must run BGP on every router in the forwarding path between two external autonomous systems.
+- [BGP Graceful Shutdown](https://bgplabs.net/challenge/03-graceful-shutdown.md): Implement BGP Graceful Shutdown (RFC 8326) on a customer and a provider router to move traffic away from an uplink before its maintenance.
+- [Stop the Propagation of Configuration Errors](https://bgplabs.net/challenge/04-block-fat-fingers.md): Protect the Internet from your customers' BGP configuration errors with a policy template that filters bogus prefixes and AS paths on customer sessions.
+- [Merge Networks Using Different BGP AS Numbers](https://bgplabs.net/challenge/20-merge-as.md): Merge two networks using different BGP AS numbers and IGPs with a single new BGP session, while keeping optimal end-to-end routing.
+- [Minimize the Forwarding Table on BGP Routers](https://bgplabs.net/challenge/30-reduce-fib.md): Remove the routes received from upstream ISPs from the forwarding table of a provider edge router and use default routing to reach them.
+- [BGP-Free Core in a Transit Network](https://bgplabs.net/challenge/40-mpls-core.md): Build a BGP-free core in a transit network by carrying traffic between edge routers in MPLS label-switched paths built with LDP or SR-MPLS.
 
 ## Optional
 
-- [Using BIRD BGP Daemon as a BGP Route Reflector](https://bgplabs.net/challenge/01-bird-rr.md): In a previous lab exercise, you used BGP route reflectors on core routers to reduce the number of IBGP sessions in your network. BGP route reflection is a pure control plane functionality and does not have to run on a router (or a layer-3 switch).
-- [Implement Anycast Services with BGP](https://bgplabs.net/challenge/02-anycast.md): In this lab exercise, you'll build a DNS server farm with multiple servers connected to the same layer-3 access switch.
-- [EBGP-Only Data Center Design](https://bgplabs.net/challenge/05-ebgp-dc.md): In this lab exercise, you'll build a modern layer-3-only leaf-and-spine data center fabric using EBGP as the sole routing protocol within the fabric and between the leaf (top-of-rack) switches and the servers.
-- [Run EBGP Between VRF Instances on a Single Router](https://bgplabs.net/challenge/21-loopback-vrf.md): In the Running EBGP Across a Firewall lab exercise, you learned how to establish a multihop EBGP session across a layer-3 firewall between an internal router and a WAN edge router.
-- [BGP as a High Availability Protocol](https://bgplabs.net/challenge/22-bgp-ha-protocol.md): In the Running EBGP Across a Firewall lab exercise, you learned how to establish a multihop EBGP session across a layer-3 firewall between an internal router and a WAN edge router.
+- [Using BIRD BGP Daemon as a BGP Route Reflector](https://bgplabs.net/challenge/01-bird-rr.md): Configure the BIRD Internet Routing Daemon running in a container as the BGP route reflector for the routers in your autonomous system.
+- [Implement Anycast Services with BGP](https://bgplabs.net/challenge/02-anycast.md): Build an anycast DNS server farm in which the servers use BGP to advertise the same IP address to an access switch that load-balances across them.
+- [EBGP-Only Data Center Design](https://bgplabs.net/challenge/05-ebgp-dc.md): Build an IPv6-only leaf-and-spine data center fabric that uses EBGP over IPv6 link-local addresses as the only routing protocol, including to servers.
+- [Run EBGP Between VRF Instances on a Single Router](https://bgplabs.net/challenge/21-loopback-vrf.md): Use a WAN VRF on a single router to run a multihop EBGP session across a firewall between your internal network and the Internet uplink.
+- [BGP as a High Availability Protocol](https://bgplabs.net/challenge/22-bgp-ha-protocol.md): Run multihop EBGP sessions across two firewalls and use BGP to select the primary firewall and fail over to the backup one.

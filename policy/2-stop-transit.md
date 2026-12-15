@@ -1,3 +1,6 @@
+---
+description: "Stop your multihomed site from becoming a transit network between two ISPs by filtering the routes it advertises based on the AS path."
+---
 # Filter Transit Routes
 
 In the previous lab exercises, you [configured EBGP sessions](../basic/2-multihomed.md) with two routers belonging to upstream ISPs.

@@ -1,3 +1,6 @@
+---
+description: "Protect the Internet from your customers' BGP configuration errors with a policy template that filters bogus prefixes and AS paths on customer sessions."
+---
 # Stop the Propagation of Configuration Errors
 
 *Nobody is perfect*, including the networking engineers configuring BGP in your customers' networks. Still, it's your job as a responsible Internet Service Provider to filter the results of those mistakes before they reach the wider Internet.[^VZ]

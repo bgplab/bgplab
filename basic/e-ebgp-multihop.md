@@ -1,3 +1,6 @@
+---
+description: "Establish a multihop EBGP session across a firewall between a campus core router and a WAN edge router, and advertise the campus prefix over it."
+---
 # Running EBGP Across a Firewall
 
 Sometimes, you have to exchange BGP prefixes across a path containing intermediate devices not running BGP[^NCAD]. The intermediate devices could (for example) be high-speed switches with limited software support[^LIC], devices with small routing tables, or firewalls using static routing for security reasons.

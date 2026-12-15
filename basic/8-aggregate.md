@@ -1,3 +1,6 @@
+---
+description: "Use BGP route aggregation to advertise a site prefix only when the WAN edge router has at least one more-specific route to it."
+---
 # BGP Route Aggregation
 
 In the [Advertise IPv4 Prefixes to BGP Neighbors](3-originate.md), you configured a router to advertise the IP prefix assigned to your site unconditionally. That's good enough for small, non-redundant networks; in more complex scenarios, you'd want a WAN edge router to advertise a prefix only if it can reach at least some parts of that address space.

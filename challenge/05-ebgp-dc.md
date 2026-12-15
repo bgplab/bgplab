@@ -1,3 +1,6 @@
+---
+description: "Build an IPv6-only leaf-and-spine data center fabric that uses EBGP over IPv6 link-local addresses as the only routing protocol, including to servers."
+---
 # EBGP-Only Data Center Design
 
 In this lab exercise, you'll build a modern layer-3-only leaf-and-spine data center fabric using EBGP as the sole routing protocol within the fabric and between the leaf (top-of-rack) switches and the servers.

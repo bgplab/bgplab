@@ -1,3 +1,6 @@
+---
+description: "Add a core router between two BGP edge routers and discover why every router in the forwarding path of a transit network needs IBGP sessions."
+---
 # Build a Transit Network with IBGP
 
 In the *[Establish an IBGP Session Between WAN Edge Routers](1-edge.md)* lab exercise, you built a simple network with two adjacent BGP routers. In this exercise, you'll explore the impact of adding a core router between edge routers running BGP.

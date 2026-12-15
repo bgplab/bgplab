@@ -1,3 +1,6 @@
+---
+description: "Configure dynamic EBGP and IBGP peers on a hub router so it accepts BGP sessions from any neighbor within a specified IP prefix."
+---
 # Dynamic BGP Peers
 
 Unless you have a fully automated network provisioning system, configuring BGP neighbors on routers with hundreds or thousands of neighbors can become cumbersome. Fortunately, most BGP implementations support *dynamic peers*; when configuring them on a BGP router, it accepts any incoming TCP session on port 179 as long as it matches an IP prefix, an IP access-control list, or a prefix list.

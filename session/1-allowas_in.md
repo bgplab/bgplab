@@ -1,3 +1,6 @@
+---
+description: "Connect multiple sites using the same BGP AS number through an MPLS/VPN provider and make your routers accept their own AS number in the AS path."
+---
 # Reuse a BGP AS Number Across Multiple Sites
 
 In the [Redistribute IGP Information Into BGP](https://bgplabs.net/basic/5-redistribute/) exercise, you practiced using BGP with a service provider offering MPLS/VPN services. At that time, the service provider gave you two autonomous systems (one per site), which might not be feasible for large service providers[^4B]. In this lab, you'll practice a more realistic scenario in which you get the same BGP AS number for all sites.

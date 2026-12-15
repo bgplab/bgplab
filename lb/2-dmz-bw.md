@@ -1,3 +1,6 @@
+---
+description: "Use the BGP Link Bandwidth extended community to implement unequal-cost load balancing across EBGP uplinks with different bandwidths."
+---
 # EBGP Load Balancing with BGP Link Bandwidth
 
 In [the previous exercise](1-ebgp.md), you configured Equal-Cost Multipathing (ECMP) between EBGP paths. ECMP results in your router sending approximately the same amount of traffic across all equal-cost links. That approach results in suboptimal performance if the links have different bandwidths, in which case you need *Weighted* ECMP[^SCDW].

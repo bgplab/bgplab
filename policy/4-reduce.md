@@ -1,3 +1,6 @@
+---
+description: "Use inbound filters to shrink your BGP table: accept only the default routes and the prefixes originated by the secondary ISP."
+---
 # Minimize the Size of Your BGP Table
 
 In the previous lab exercises, you established EBGP sessions with two upstream Service Providers, [accepted all routes they were willing to send you](../basic/2-multihomed.md), and let your router do its magic selecting the best BGP routes.

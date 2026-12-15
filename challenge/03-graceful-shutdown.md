@@ -1,3 +1,6 @@
+---
+description: "Implement BGP Graceful Shutdown (RFC 8326) on a customer and a provider router to move traffic away from an uplink before its maintenance."
+---
 # BGP Graceful Shutdown
 
 Imagine you have to perform maintenance of the primary uplink of your mission-critical site. You could shut down the link (or power off the router) and wait for a few minutes for the global Internet to adapt to the change[^ES], or you could do the right thing and try to shift the traffic to the backup link before shutting down the primary one.

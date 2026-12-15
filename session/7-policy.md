@@ -1,3 +1,6 @@
+---
+description: "Use BGP policy templates to apply a consistent set of routing policy settings (filters, communities) to many EBGP neighbors."
+---
 # BGP Policy Templates
 
 Finishing at least some of the [BGP routing policies](../policy/index.md) exercises probably made you realize how many nerd knobs one can attach to a BGP neighbor. Now imagine applying that set of settings to dozens of neighbors you have at an Internet Exchange Point (or to hundreds of customer connections) while making sure the changes in your policy are consistently applied to every neighbor.

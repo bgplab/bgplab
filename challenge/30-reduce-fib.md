@@ -1,3 +1,6 @@
+---
+description: "Remove the routes received from upstream ISPs from the forwarding table of a provider edge router and use default routing to reach them."
+---
 # Minimize the Forwarding Table on BGP Routers
 
 The global Internet BGP routing table has close to a million entries, and even though most of them would be reachable from the same small set of exit points from your network, you still have to store them in the forwarding tables of your routers, making your devices more expensive than necessary.

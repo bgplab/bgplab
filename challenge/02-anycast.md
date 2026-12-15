@@ -1,3 +1,6 @@
+---
+description: "Build an anycast DNS server farm in which the servers use BGP to advertise the same IP address to an access switch that load-balances across them."
+---
 # Implement Anycast Services with BGP
 
 In this lab exercise, you'll build a DNS server farm with multiple servers connected to the same layer-3 access switch[^DFNR]. 

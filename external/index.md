@@ -1,3 +1,6 @@
+---
+description: "Build the BGP labs without netlab: use the lab wiring tables, and configure the external BGP routers and the initial device configurations yourself."
+---
 # Manual Setup
 
 You don't have to use _[netlab](https://netlab.tools)_ to create your labs; you can build them with any other tool, or use physical devices or a mix of physical- and virtual devices.

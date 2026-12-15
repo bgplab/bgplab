@@ -1,3 +1,6 @@
+---
+description: "Select the primary link for incoming traffic by advertising a summary prefix over the backup link and more-specific prefixes over the primary one."
+---
 # Use Disaggregated Prefixes to Select the Primary Link
 
 Previous lab exercises in the *[‌Influencing Incoming (Ingress) Traffic Flow](index.md#ingress)* part of the *[BGP Routing Policies](index.md)* section described various mechanisms you can use to try to influence the inbound traffic flow. None of these tools work when dealing with "suboptimal" ISPs; in those rare moments, you'll have to use a bigger hammer.

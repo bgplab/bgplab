@@ -1,3 +1,6 @@
+---
+description: "Attach BGP communities to outgoing updates to make an upstream ISP lower its local preference when AS-path prepending isn't enough."
+---
 # Attach BGP Communities to Outgoing BGP Updates
 
 In previous lab exercises, you figured out how to nudge an adjacent network to prefer one of the links with the [Multi-Exit Discriminator attribute](6-med.md), and how to push a bit harder with [AS path prepending](7-prepend.md). Sometimes, more than that is needed, and in this lab exercise, you'll have to deal with a scenario in which a Service Provider routing policy interferes strongly with your intentions.

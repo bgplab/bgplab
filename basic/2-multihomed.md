@@ -1,3 +1,6 @@
+---
+description: "Connect a WAN edge router to two upstream ISPs with EBGP sessions and inspect the prefixes and default routes they advertise."
+---
 # Configure Multiple EBGP Sessions
 
 Now that you know how to [configure an EBGP session](1-session.md), let's move on to a more realistic scenario: you have a site with a WAN edge router connected to two upstream ISPs, and you're running EBGP with them.

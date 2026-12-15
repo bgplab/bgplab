@@ -1,4 +1,5 @@
 ---
+description: "An alphabetical list of BGP attributes and technologies, from address families to weights, with the lab exercises you can use to practice them."
 title: Labs by BGP Attributes and Technologies
 ---
 # Labs Sorted by BGP Attributes and Technologies

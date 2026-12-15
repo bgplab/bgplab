@@ -1,4 +1,5 @@
 ---
+description: "Install netlab, select the network devices and the virtualization environment for your BGP labs, and set the devices used in all lab exercises."
 title: Installation and Setup
 ---
 # Software Installation and Lab Setup
