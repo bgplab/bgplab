@@ -1,3 +1,6 @@
+---
+description: "Configure equal-cost multipath (ECMP) load balancing across EBGP paths, including paths through different autonomous systems."
+---
 # Load Balancing across External BGP Paths
 
 Modern BGP implementations usually forward traffic across equal-cost external BGP paths (Equal-Cost Multipath or ECMP). Unfortunately, the default definition of the *equal-cost* paths usually includes *most BGP path attributes being equal*, and many implementations provide nerd knobs you can use to fine-tune which BGP path attributes you want to ignore when considering ECMP paths.

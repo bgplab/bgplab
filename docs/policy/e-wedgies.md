@@ -1,3 +1,6 @@
+---
+description: "Explore BGP wedgies (RFC 4264), the unintended stable states of BGP routing, in a two-tier ISP topology, and push the network out of one."
+---
 # Resolve BGP Wedgies
 
 In the [Attach BGP Communities to Outgoing BGP Updates](8-community-attach.md) exercise, you've learned how to use BGP communities to tell Internet Service Providers to reduce BGP local preference on their end because you want to use a connection as a backup link.

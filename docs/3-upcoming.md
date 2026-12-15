@@ -1,3 +1,6 @@
+---
+description: "Lab exercises we're still working on: controlling inbound traffic, BGP in Service Provider networks, advanced scenarios, and MPLS with BGP."
+---
 # Upcoming Labs
 
 You can already enjoy [dozens of lab exercises](index.md), but there are still things worth developing, for example:

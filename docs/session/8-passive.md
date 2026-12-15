@@ -1,3 +1,6 @@
+---
+description: "Make a hub BGP router passive so it accepts BGP sessions but never initiates them, and observe its view of neighbors that shut down their sessions."
+---
 # Passive BGP Sessions
 
 BGP routers continuously try to establish TCP sessions (and start the BGP protocol) with the configured neighbors. That persistence might result in performance challenges when a hub router has hundreds (or thousands) of spoke neighbors that might not always be reachable. In those cases, a *passive* BGP router might offer an advantage; such a router would accept incoming TCP sessions to port 179 but never try to establish a TCP session with its BGP neighbors.

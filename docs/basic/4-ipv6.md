@@ -1,3 +1,6 @@
+---
+description: "Add IPv6 to a multihomed site: establish IPv6 EBGP sessions with two upstream ISPs and advertise your IPv6 prefix to them."
+---
 # Configure BGP for IPv6
 
 In the previous lab exercises, you [configured EBGP sessions with two upstream ISPs](2-multihomed.md) and [advertised IPv4 prefixes to them](3-originate.md). Now, let's add IPv6 to the mix.

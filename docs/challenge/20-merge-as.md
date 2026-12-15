@@ -1,3 +1,6 @@
+---
+description: "Merge two networks using different BGP AS numbers and IGPs with a single new BGP session, while keeping optimal end-to-end routing."
+---
 # Merge Networks Using Different BGP AS Numbers
 
 When dealing with the networking aspects of mergers and acquisitions, you might encounter a scenario in which you'll have to merge two networks running BGP:

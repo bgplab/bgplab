@@ -1,3 +1,6 @@
+---
+description: "The story behind the Open-Source BGP Configuration Labs: from a 1990s deep-dive BGP course to hands-on labs built with netlab."
+---
 # About the Project
 
 In the early 1990s, I managed to persuade the powers that be within Cisco's European training organization that they needed a deep-dive BGP course, resulting in a three-day (later extended to five days) Advanced BGP Configuration and Troubleshooting (ABCT) course[^CD]. I was delivering that course for close to a decade, allowing me to gradually build a decent story explaining the reasoning and use cases behind most of (then available) BGP features, from simple EBGP sessions to BGP route reflectors and communities[^EC].

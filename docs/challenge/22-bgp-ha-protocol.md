@@ -1,3 +1,6 @@
+---
+description: "Run multihop EBGP sessions across two firewalls and use BGP to select the primary firewall and fail over to the backup one."
+---
 # BGP as a High Availability Protocol
 
 In the [Running EBGP Across a Firewall](../basic/e-ebgp-multihop.md) lab exercise, you learned how to establish a multihop EBGP session across a layer-3 firewall between an internal router and a WAN edge router.

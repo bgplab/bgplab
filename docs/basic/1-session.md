@@ -1,3 +1,6 @@
+---
+description: "Start with the simplest possible BGP scenario: configure a single EBGP session between your router and an upstream ISP router."
+---
 # Configure a Single EBGP Session
 
 We'll start with the simplest possible scenario: configure an EBGP session between your device and an upstream router (X1).

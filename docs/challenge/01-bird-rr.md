@@ -1,3 +1,6 @@
+---
+description: "Configure the BIRD Internet Routing Daemon running in a container as the BGP route reflector for the routers in your autonomous system."
+---
 # Using BIRD BGP Daemon as a BGP Route Reflector
 
 In a [previous lab exercise](../ibgp/3-rr.md), you used BGP route reflectors on core routers to reduce the number of IBGP sessions in your network. BGP route reflection is a pure control plane functionality and does not have to run on a router (or a layer-3 switch). You'll use the BIRD Internet Routing Daemon in this lab as a BGP route reflector.

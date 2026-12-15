@@ -1,3 +1,6 @@
+---
+description: "Use the local AS feature to present a different BGP AS number to each upstream ISP when they assign you different private AS numbers."
+---
 # Use Multiple AS Numbers on the Same Router
 
 Some end-customers want to run BGP with their Internet Service Providers (ISPs) without acquiring a public BGP AS number. In such cases, ISPs might allocate a private BGP AS number to them. However, if you want to connect to multiple ISPs, you cannot expect to get the same private BGP AS number from all of them; your router will have to pretend it has multiple identities.

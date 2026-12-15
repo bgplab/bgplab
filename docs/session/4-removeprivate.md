@@ -1,3 +1,6 @@
+---
+description: "Remove the private BGP AS numbers of your customers from the AS path the ISP advertises to its EBGP peers and upstream providers."
+---
 # Remove Private BGP AS Numbers from the AS Path
 
 Some end customers use private BGP AS numbers when running BGP with their Internet Service Providers (ISPs). Those AS numbers should not appear in the BGP AS path when the ISP advertises those prefixes to its peers and upstream providers.

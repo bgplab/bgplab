@@ -1,3 +1,6 @@
+---
+description: "Run EBGP sessions over IPv6 link-local addresses: specify interfaces instead of neighbors and use RFC 8950 next hops to carry IPv4 prefixes."
+---
 # EBGP Sessions over IPv6 LLA Interfaces
 
 BGP needs TCP sessions to run, and every TCP session needs a remote IP address to be established. That's why we always had to configure the IPv4 or IPv6 addresses of the BGP neighbors.

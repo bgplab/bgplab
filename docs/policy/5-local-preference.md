@@ -1,3 +1,6 @@
+---
+description: "Use BGP local preference to make all routers in a site with two WAN edge routers prefer the high-speed uplink."
+---
 # Select Preferred Uplink with BGP Local Preference
 
 In a previous lab exercise, you [used BGP weights to prefer a high-speed uplink over a low-speed uplink](1-weights.md). That worked well because you had both links attached to the same router. Now, imagine that you have a redundant design with two routers and want to prefer the C1-X1 link over the slower C2-X2 link.

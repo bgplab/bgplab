@@ -1,3 +1,6 @@
+---
+description: "Build a BGP-free core in a transit network by carrying traffic between edge routers in MPLS label-switched paths built with LDP or SR-MPLS."
+---
 # BGP-Free Core in a Transit Network
 
 In the *‌[Build a Transit Network with IBGP](../ibgp/2-transit.md)* lab exercise, you discovered why you must run BGP on every router in the forwarding path between two external autonomous systems. Some Internet Service Providers don't want to have full Internet routing tables on their core routers and use a different approach: hide the transit traffic from the core routers by encapsulating it into a GRE/VXLAN tunnel or by sending it across the network in an MPLS virtual circuit (Label Switched Path – LSP). That's what you'll practice in this lab exercise.

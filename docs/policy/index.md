@@ -1,3 +1,6 @@
+---
+description: "Lab exercises covering BGP routing policies: filter BGP updates, adjust outgoing traffic, influence incoming traffic, and build complex policies."
+---
 # BGP Routing Policies
 
 These lab exercises will help you master the essential tools you can use in BGP routing policies. You will also be able to practice creating more complex routing policies.

@@ -1,3 +1,6 @@
+---
+description: "Run the BGP labs in a free GitHub codespace: create the codespace, select the lab devices, start a lab, and clean up when you're done."
+---
 # Use GitHub Codespaces
 
 You can run BGP labs in (free[^UTAP]) [GitHub codespaces](https://docs.github.com/en/codespaces/overview); all you need is a GitHub account:

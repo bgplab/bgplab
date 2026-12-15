@@ -1,3 +1,6 @@
+---
+description: "Attach the well-known NO_EXPORT community to routes received from upstream ISPs to stop leaking transit routes between them."
+---
 # Using No-Export Community to Filter Transit Routes
 
 [RFC 1997](https://www.rfc-editor.org/rfc/rfc1997.html) defined several well-known BGP communities recognized by almost all BGP implementations. One of them is the NO_EXPORT community, defined as:

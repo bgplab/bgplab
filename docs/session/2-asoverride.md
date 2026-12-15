@@ -1,3 +1,6 @@
+---
+description: "Configure AS-path override on provider edge routers to replace the AS number reused at multiple customer sites with the provider AS number."
+---
 # Fix AS-Path in Environments Reusing BGP AS Numbers
 
 In the [previous lab exercise](1-allowas_in.md) exercise, you connected multiple sites using the same BGP AS number to a Service Provider network. While that works, it does require the customers to configure BGP nerd knobs that might not be supported on all devices. Wouldn't it be better if you could fix the AS path on the Service Provider routers? That's what you'll accomplish in this lab exercise -- you'll configure the Provider Edge (PE) routers to replace the customer AS number with the provider AS number.
