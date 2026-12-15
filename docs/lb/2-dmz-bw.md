@@ -74,7 +74,7 @@ You would like to use both links toward AS 65100, preferably in a 2:1 ratio.
 
 To implement unequal-cost multipathing, you have to:
 
-* Configure ECMP load balancing for EBGP paths (see the [Load Balancing across External BGP Paths](1-ebgp.md) exercise for more details).
+* Configure ECMP load balancing for EBGP paths (see the [Load Balancing Across External BGP Paths](1-ebgp.md) exercise for more details).
 * Make both paths toward 10.1.3.0/24 equal from the BGP path selection perspective. Use an inbound route map to remove the MED attribute from incoming updates or set MED in all incoming updates to the same value. Alternatively, some platforms allow you to tweak the BGP route selection algorithm to ignore MED values.
 * Set the BGP link bandwidth extended community on incoming BGP updates received from AS 65100 to influence the unequal-cost multipathing load-balancing ratio. That community is usually set in an inbound route map; some platforms allow you to set the default value per BGP neighbor.
 * Enable BGP UCMP and configure your router to use the BGP link bandwidth community to calculate the relative amount of traffic sent over each link.

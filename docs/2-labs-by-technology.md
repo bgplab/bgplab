@@ -13,7 +13,7 @@ Address families
 Advertising IP prefixes
 : * [Advertise your IPv4 address space](basic/3-originate.md)
   * [Configure BGP for IPv6](basic/4-ipv6.md)
-  * [Redistribute IGP Information Into BGP](basic/5-redistribute.md)
+  * [Redistribute IGP Information into BGP](basic/5-redistribute.md)
   * [BGP route aggregation](basic/8-aggregate.md)
   * [Advertise Default Route in BGP](basic/c-default-route.md)
   * [Use Disaggregated Prefixes to Select the Primary Link](policy/b-disaggregate.md)
@@ -62,7 +62,7 @@ EBGP sessions
 : * [Establish an EBGP session](basic/1-session.md) with an ISP
   * [Connect to two upstream providers](basic/2-multihomed.md)
   * [EBGP Sessions over IPv6 LLA Interfaces](basic/d-interface.md)
-  * [Load Balancing across External BGP Paths](lb/1-ebgp.md)
+  * [Load Balancing Across External BGP Paths](lb/1-ebgp.md)
   * [Use BGP Timers and BFD to Speed Up BGP Convergence](basic/7-bfd.md)
   * [BGP Route Server in an Internet Exchange Point](session/5-routeserver.md)
   * [EBGP-Only Data Center Design](challenge/05-ebgp-dc.md) (coming soon)
@@ -84,7 +84,7 @@ IBGP sessions
 	* [Dynamic BGP Peers](session/9-dynamic.md) (coming soon)
 
 Load balancing
-: * [Load Balancing across External BGP Paths](lb/1-ebgp.md)
+: * [Load Balancing Across External BGP Paths](lb/1-ebgp.md)
   * [EBGP Load Balancing with BGP Link Bandwidth](lb/2-dmz-bw.md)
 	* [IBGP Load Balancing with BGP Link Bandwidth](lb/3-ibgp.md)
   * [IBGP Load Balancing with BGP Additional Paths](lb/4-ibgp-add-path.md)

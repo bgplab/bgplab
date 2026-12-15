@@ -67,7 +67,7 @@ You can start the lab [on your own lab infrastructure](../1-setup.md) or in [Git
 
 ## Redistribute OSPF into BGP
 
-BGP will summarize (aggregate) only prefixes already in the BGP table. Your BGP tables are currently empty (you have not configured any prefixes to advertise). Redistribute OSPF into BGP on R1 to populate the BGP table with the prefixes from the 10.42.42.0/24 address space as you did in the [Redistribute IGP Information Into BGP](5-redistribute.md) lab exercise.
+BGP will summarize (aggregate) only prefixes already in the BGP table. Your BGP tables are currently empty (you have not configured any prefixes to advertise). Redistribute OSPF into BGP on R1 to populate the BGP table with the prefixes from the 10.42.42.0/24 address space as you did in the [Redistribute IGP Information into BGP](5-redistribute.md) lab exercise.
 
 !!! Note
     When you configure OSPF-to-BGP redistribution, some network devices redistribute only routes received from other OSPF routers, while other devices also redistribute local subnets on which you're running OSPF. This implementation difference will not impact our lab exercise but might result in slightly different printouts.
