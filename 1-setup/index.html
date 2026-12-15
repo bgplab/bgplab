@@ -502,7 +502,7 @@
 <p>It&rsquo;s easiest to use the BGP labs with <em><a href="https://netlab.tools/">netlab</a></em>. Still, you can use most of them (potentially with slightly reduced functionality) with any other virtual lab environment or on physical gear. For the rest of this document, we&rsquo;ll assume you decided to use <em>netlab</em>; if you want to set up your lab in some other way, read the <a href="../external/">Manual Setup</a> document.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>While BGP labs work with <em>netlab</em> release 2.0 or later (some labs require a newer release), we recommend using a recent release (for example, 26.09). If you&rsquo;re using an earlier <em>netlab</em> release, please upgrade with <code>pip3 install --upgrade networklab</code>.</p>
+<p>While BGP labs work with <em>netlab</em> release 25.12.03 or later (some labs require a newer release), we recommend using a recent release (for example, 26.09). If you&rsquo;re using an earlier <em>netlab</em> release, please upgrade with <code>pip3 install --upgrade networklab</code>.</p>
 </div>
 <h2 id="select-the-network-devices-you-will-work-with">Select the Network Devices You Will Work With</h2>
 <p>FRRouting devices can be run in all <a href="https://netlab.tools/providers/"><em>netlab</em>-supported virtualization environments</a> (Docker containers or KVM/libvirt virtual machines), and if you want to start practicing BGP with minimum hassle, consider using them for all lab devices.</p>
@@ -572,7 +572,7 @@
 <p>After you get a local copy of the repository:</p>
 <ul>
 <li>Change the directory to the top directory of the cloned repository<sup id="fnref:BLB"><a class="footnote-ref" href="#fn:BLB">6</a></sup>.</li>
-<li>Verify the current project defaults with the <code>netlab defaults --project</code> command<sup id="fnref:R27"><a class="footnote-ref" href="#fn:R27">7</a></sup>:</li>
+<li>Verify the current project defaults with the <code>netlab defaults --project</code> command:</li>
 </ul>
 <pre><code>$ netlab defaults --project
 device = frr (project)
@@ -580,7 +580,7 @@ groups.external.device = frr (project)
 provider = clab (project)
 </code></pre>
 <ul>
-<li>If needed, change the project defaults to match your environment with the <code>netlab defaults --project _setting_=_value_</code> command or edit the <code>defaults.yml</code> file with a text editor like <code>vi</code> or <code>nano</code>. For example, use these commands to change your devices to Cisco CSRs running as virtual machines<sup id="fnref:CSR"><a class="footnote-ref" href="#fn:CSR">8</a></sup>:</li>
+<li>If needed, change the project defaults to match your environment with the <code>netlab defaults --project _setting_=_value_</code> command or edit the <code>defaults.yml</code> file with a text editor like <code>vi</code> or <code>nano</code>. For example, use these commands to change your devices to Cisco CSRs running as virtual machines<sup id="fnref:CSR"><a class="footnote-ref" href="#fn:CSR">7</a></sup>:</li>
 </ul>
 <pre><code class="language-shell">$ netlab defaults --project device=csr
 The default setting device is already set in project defaults
@@ -621,11 +621,8 @@ provider set to libvirt in /home/user/BGP/defaults.yml
 <li id="fn:BLB">
 <p><code>bgplab</code> if you used the simple version of the <strong>git clone</strong> command&#160;<a class="footnote-backref" href="#fnref:BLB" title="Jump back to footnote 6 in the text">&#8617;</a></p>
 </li>
-<li id="fn:R27">
-<p>Available in <em>netlab</em> release 2.0.1 and later. Edit the <code>defaults.yml</code> file if you&rsquo;re using an older release.&#160;<a class="footnote-backref" href="#fnref:R27" title="Jump back to footnote 7 in the text">&#8617;</a></p>
-</li>
 <li id="fn:CSR">
-<p>Assuming you built the <a href="https://netlab.tools/labs/csr/">CSR Vagrant box</a> first&#160;<a class="footnote-backref" href="#fnref:CSR" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+<p>Assuming you built the <a href="https://netlab.tools/labs/csr/">CSR Vagrant box</a> first&#160;<a class="footnote-backref" href="#fnref:CSR" title="Jump back to footnote 7 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div></div>
