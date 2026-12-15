@@ -13,7 +13,7 @@ The labs cover:
 * [Configure Multiple EBGP Sessions](basic/2-multihomed)
 * [Advertise IPv4 Prefixes to BGP Neighbors](basic/3-originate)
 * [Configure BGP for IPv6](basic/4-ipv6)
-* [Redistribute IGP Information Into BGP](basic/5-redistribute)
+* [Redistribute IGP Information into BGP](basic/5-redistribute)
 
 **Protecting BGP Sessions**
 
@@ -52,7 +52,7 @@ The labs cover:
 
 **Load Balancing**
 
-* [Load Balancing across External BGP Paths](lb/1-ebgp)
+* [Load Balancing Across External BGP Paths](lb/1-ebgp)
 * [EBGP Load Balancing with BGP Link Bandwidth](lb/2-dmz-bw)
 * [IBGP Load Balancing with BGP Link Bandwidth](lb/3-ibgp)
 * [IBGP Load Balancing with BGP Additional Paths](lb/4-ibgp-add-path)

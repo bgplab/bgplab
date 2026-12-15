@@ -1,4 +1,4 @@
-# Redistribute IGP Information Into BGP
+# Redistribute IGP Information into BGP
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 plugin: [ check_validate ]
@@ -45,7 +45,7 @@ links:
 - s2
 
 message: |
-  The "Redistribute IGP Information Into BGP" lab is ready. Connect to your
+  The "Redistribute IGP Information into BGP" lab is ready. Connect to your
   routers with "netlab connect".
 
   Have fun!

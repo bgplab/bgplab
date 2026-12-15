@@ -1,4 +1,4 @@
-# Load Balancing across External BGP Paths
+# Load Balancing Across External BGP Paths
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.12.03'
@@ -30,5 +30,5 @@ nodes:
 links: [ rtr-p1, rtr-p2, rtr-p3, p1-p2, p2-c2, p3-c2 ]
 
 message: |
-  The "Load Balancing across External BGP Paths" lab is ready.
+  The "Load Balancing Across External BGP Paths" lab is ready.
   Use "netlab connect rtr" to connect to your router.

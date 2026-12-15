@@ -76,7 +76,7 @@ After enabling the BGP daemon and restarting FRRouting, you should see the `bgpd
 
 ## Work with the FRRouting CLI {#vtysh}
 
-The FRRouting suite includes a virtual terminal shell (*vtysh*) that closely resembles the industry-standard CLI[^ISC]. It must be started from the Linux command line using the **vtysh** command. The `vtysh` CLI must run as the root user unless you change the FRRouting permissions to allow a regular user to use it. The usual command to start the *vtysh* is thus `sudo vtysh` (but see also [To Sudo Or Not to Sudo](#sudo)).
+The FRRouting suite includes a virtual terminal shell (*vtysh*) that closely resembles the industry-standard CLI[^ISC]. It must be started from the Linux command line using the **vtysh** command. The `vtysh` CLI must run as the root user unless you change the FRRouting permissions to allow a regular user to use it. The usual command to start the *vtysh* is thus `sudo vtysh` (but see also [To Sudo or Not to Sudo](#sudo)).
 
 [^ISC]: An euphemism for *Cisco IOS CLI* that is used when you try to avoid nasty encounters with Cisco's legal team.
 
@@ -142,7 +142,7 @@ x1(config)# router bgp 65100
 x1(config-router)#
 ```
 
-## To Sudo Or Not to Sudo {#sudo}
+## To Sudo or Not to Sudo {#sudo}
 
 The _vtysh_ usually needs to run as the **root** user, so you should start it with `sudo vtysh`. Unfortunately, things are never as simple as they look:
 

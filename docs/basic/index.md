@@ -20,7 +20,7 @@ In these labs, you'll learn how to:
 * [Connect to two upstream providers](2-multihomed.md)
 * [Advertise your IPv4 address space](3-originate.md)
 * [Configure BGP for IPv6](4-ipv6.md)
-* [Redistribute IGP Information Into BGP](5-redistribute.md)
+* [Redistribute IGP Information into BGP](5-redistribute.md)
 
 ## Protecting BGP Sessions (Optional) {#protect}
 
@@ -58,7 +58,7 @@ Even though one should not use the same BGP AS number in multiple networks or mo
 
 Modern BGP implementations perform simple EBGP and IBGP equal-cost multipathing[^ECMP] (ECMP) without additional configuration. Still, you might have to fine-tune it to adapt its behavior to your environment. These lab exercises cover the typical scenarios:
 
-* [Load Balancing across External BGP Paths](../lb/1-ebgp.md)
+* [Load Balancing Across External BGP Paths](../lb/1-ebgp.md)
 * [EBGP Load Balancing with BGP Link Bandwidth](../lb/2-dmz-bw.md)
 * [IBGP Load Balancing with BGP Link Bandwidth](../lb/3-ibgp.md) 
 * [IBGP Load Balancing with BGP Additional Paths](../lb/4-ibgp-add-path.md)
