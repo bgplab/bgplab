@@ -1,4 +1,5 @@
 # Check RTR-X1 EBGP session
+---
 ebgp_r1:
   description: Check EBGP session with R1
   fail: The R1-X2 EBGP session is not established

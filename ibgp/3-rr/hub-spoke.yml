@@ -1,5 +1,5 @@
 # Configure a BGP session with an external BGP speaker
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 
 name: rr

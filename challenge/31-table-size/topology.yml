@@ -26,7 +26,7 @@ links:
   isp3:
   prefix.ipv4: 172.16.42.0/24
 
-#_include: [ validate.yml ]
+# _include: [ validate.yml ]
 
 message: |
   The "BGP Route Server in an Internet Exchange Point" lab is ready.

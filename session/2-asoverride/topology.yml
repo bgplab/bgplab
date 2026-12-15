@@ -1,5 +1,6 @@
 # Fix AS-Path in Environments Reusing BGP AS Numbers
 #
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 
 plugin: [ check_validate, check_extra_config ]

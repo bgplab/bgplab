@@ -1,5 +1,5 @@
 # Use BGP Route Reflectors
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 
 version: '26.06'

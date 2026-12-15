@@ -1,5 +1,5 @@
 # Establish an IBGP Session Between WAN Edge Routers
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 
 plugin: [ check_validate ]

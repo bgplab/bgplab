@@ -1,5 +1,5 @@
 # Protect BGP Sessions with Passwords and GTSM
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 
 version: '26.06'

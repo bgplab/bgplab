@@ -1,5 +1,5 @@
 # Protect BGP Sessions with TCP Authentication Option (TCP-AO)
-
+---
 defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.12.03'
 

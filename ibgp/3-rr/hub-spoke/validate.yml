@@ -1,3 +1,4 @@
+---
 pfx_l1_s1:
   description: Check that S1 advertises the L1 prefix
   devices: [ frr, eos ]

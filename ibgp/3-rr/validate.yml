@@ -1,3 +1,4 @@
+---
 pfx_l1:
   description: Check that the L1 prefix is not advertised directly
   fail: There are still some leaf-to-leaf IBGP sessions
